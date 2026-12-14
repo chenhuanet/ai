@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="示意图：扩散模型的前向加噪与反向去噪">
+  <rect width="1200" height="420" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="46" font-size="24">扩散模型：前向加噪 → 反向去噪</text>
+    <text x="60" y="74" font-size="15" fill="#6b6258">Forward noising turns an image into noise; the network learns to reverse it.</text>
+  </g>
+
+  <!-- forward chain -->
+  <g font-family="'Noto Serif SC','Songti SC',serif">
+    <text x="60" y="120" font-size="16">前向（训练）：图像 → 噪声</text>
+    <rect x="60" y="140" width="150" height="110" rx="8" fill="#c9763c" stroke="#3d372f" stroke-width="1.4"/>
+    <text x="135" y="200" font-size="14" text-anchor="middle" fill="#fff">图像 x₀</text>
+    <text x="240" y="195" font-size="20">→ 加噪 →</text>
+    <rect x="330" y="140" width="150" height="110" rx="8" fill="#8f8f88" stroke="#3d372f" stroke-width="1.4"/>
+    <text x="405" y="200" font-size="14" text-anchor="middle" fill="#fff">半噪声 xₜ</text>
+    <text x="510" y="195" font-size="20">→ 加噪 →</text>
+    <rect x="600" y="140" width="150" height="110" rx="8" fill="#4f7186" stroke="#3d372f" stroke-width="1.4"/>
+    <text x="675" y="200" font-size="14" text-anchor="middle" fill="#fff">纯噪声 x_T</text>
+    <text x="790" y="195" font-size="14" fill="#6b6258">T 步，逐步加噪</text>
+  </g>
+
+  <!-- reverse chain -->
+  <g font-family="'Noto Serif SC','Songti SC',serif">
+    <text x="60" y="290" font-size="16">反向（生成）：噪声 → 图像（网络学去噪）</text>
+    <rect x="60" y="310" width="150" height="80" rx="8" fill="#4f7186" stroke="#3d372f" stroke-width="1.4"/>
+    <text x="135" y="355" font-size="14" text-anchor="middle" fill="#fff">纯噪声</text>
+    <text x="240" y="350" font-size="20">→ 去噪 →</text>
+    <rect x="330" y="310" width="150" height="80" rx="8" fill="#8f8f88" stroke="#3d372f" stroke-width="1.4"/>
+    <text x="405" y="355" font-size="14" text-anchor="middle" fill="#fff">半噪声</text>
+    <text x="510" y="350" font-size="20">→ 去噪 →</text>
+    <rect x="600" y="310" width="150" height="80" rx="8" fill="#c9763c" stroke="#3d372f" stroke-width="1.4"/>
+    <text x="675" y="355" font-size="14" text-anchor="middle" fill="#fff">图像</text>
+    <text x="790" y="350" font-size="14" fill="#6b6258">每步预测并减去噪声</text>
+  </g>
+</svg>

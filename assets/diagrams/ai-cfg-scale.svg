@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="示意图：CFG 引导强度从低到高的效果">
+  <rect width="1200" height="420" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="46" font-size="24">CFG 引导强度：低 → 高</text>
+    <text x="60" y="74" font-size="15" fill="#6b6258">Low CFG follows the prompt loosely; high CFG follows tightly but distorts.</text>
+  </g>
+
+  <!-- low CFG -->
+  <g font-family="'Noto Serif SC','Songti SC',serif">
+    <rect x="60" y="110" width="320" height="200" rx="10" fill="#e8e2d6" stroke="#3d372f" stroke-width="1.4"/>
+    <text x="220" y="150" font-size="16" text-anchor="middle">CFG 低（如 3）</text>
+    <rect x="100" y="170" width="240" height="100" rx="6" fill="#c9b8a0" stroke="#3d372f" stroke-width="1"/>
+    <text x="220" y="225" font-size="13" text-anchor="middle" fill="#6b6258">画面自由发挥，提示词被忽略</text>
+    <text x="220" y="340" font-size="13" text-anchor="middle" fill="#6b6258">提示词服从度低，结果偏离描述</text>
+  </g>
+
+  <!-- medium CFG -->
+  <g font-family="'Noto Serif SC','Songti SC',serif">
+    <rect x="440" y="110" width="320" height="200" rx="10" fill="#e8e2d6" stroke="#3d372f" stroke-width="1.4"/>
+    <text x="600" y="150" font-size="16" text-anchor="middle">CFG 中（如 7）</text>
+    <rect x="480" y="170" width="240" height="100" rx="6" fill="#8fa88f" stroke="#3d372f" stroke-width="1"/>
+    <text x="600" y="225" font-size="13" text-anchor="middle" fill="#2a2622">跟随提示词，细节自然</text>
+    <text x="600" y="340" font-size="13" text-anchor="middle" fill="#6b6258">平衡点：服从与自然的甜点</text>
+  </g>
+
+  <!-- high CFG -->
+  <g font-family="'Noto Serif SC','Songti SC',serif">
+    <rect x="820" y="110" width="320" height="200" rx="10" fill="#e8e2d6" stroke="#3d372f" stroke-width="1.4"/>
+    <text x="980" y="150" font-size="16" text-anchor="middle">CFG 高（如 12+）</text>
+    <rect x="860" y="170" width="240" height="100" rx="6" fill="#c9763c" stroke="#3d372f" stroke-width="1"/>
+    <text x="980" y="215" font-size="13" text-anchor="middle" fill="#fff">过饱和、边缘伪影、结构崩</text>
+    <text x="980" y="340" font-size="13" text-anchor="middle" fill="#6b6258">服从度过高，画面失真</text>
+  </g>
+
+  <g font-family="'Noto Serif SC','Songti SC',serif">
+    <text x="60" y="390" font-size="14" fill="#6b6258">公式：ε̂ = ε_uncond + s·(ε_cond − ε_uncond)，s 即 CFG scale</text>
+  </g>
+</svg>
