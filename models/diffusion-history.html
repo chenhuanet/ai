@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0c0b">
+<title>扩散模型技术演进史 · AI 画图</title>
+<meta name="description" content="从 DDPM 到 DiT 与流匹配：扩散模型七年间的关键节点，只讲原理与里程碑。">
+<link rel="canonical" href="https://ai.chenhua.net/models/diffusion-history.html">
+<link rel="alternate" hreflang="zh-CN" href="https://ai.chenhua.net/models/diffusion-history.html">
+<link rel="alternate" hreflang="en" href="https://ai.chenhua.net/en/models/diffusion-history.html">
+<link rel="alternate" hreflang="x-default" href="https://ai.chenhua.net/models/diffusion-history.html">
+<link rel="icon" type="image/svg+xml" href="/assets/leaf/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="扩散模型技术演进史 · AI 画图">
+<meta property="og:description" content="从 DDPM 到 DiT 与流匹配：扩散模型七年间的关键节点，只讲原理与里程碑。">
+<meta property="og:url" content="https://ai.chenhua.net/models/diffusion-history.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<script>(function(){try{var t=localStorage.getItem("chenhua-theme")||"";if(t!=="light"&&t!=="dark"){var m=document.cookie.match(/(?:^|; )chenhua-theme=([^;]*)/);t=m?decodeURIComponent(m[1]):""}if(t!=="light"&&t!=="dark")t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/app.css?v=20261203i">
+<link rel="stylesheet" href="/assets/static.css?v=20261203i">
+<link rel="stylesheet" href="/assets/ui.css?v=20261203i">
+</head>
+<body class="static-body" data-site="ai" data-lang="zh">
+<div class="s-shell">
+<header class="appbar s-appbar">
+<a class="brand" href="https://ai.chenhua.net/" aria-label="AI 画图"><img class="leaf-mark brand-mark" src="/assets/leaf/joy.svg" width="30" height="30" alt="" aria-hidden="true" decoding="async"><span class="wm"><span class="wm-lite">出</span><span class="wm-strong">尘</span><span class="wm-lite">入</span><span class="wm-strong">画</span></span><span class="wm-en">Frame &amp; Grain</span><span class="sub">生成、方法与声明</span></a>
+<nav class="desknav" aria-label="站内导航"><a href="https://chenhua.net/">主站</a><a href="https://ai.chenhua.net/" class="on" aria-current="page">AI 画图</a><a href="https://painting.chenhua.net/">学画画</a><a href="https://paint.chenhua.net/">绘画史</a><a href="https://photography.chenhua.net/">学拍照</a><a href="https://photo.chenhua.net/">摄影史</a><a href="https://chenhua.net/images/">图片库</a><a href="https://netcn.org/">导航</a></nav>
+<div class="right">
+<a class="langbtn" href="/en/models/diffusion-history.html" data-lang-link aria-label="切换到英文" title="切换到英文"><span class="langbtn-txt">EN</span></a>
+<button class="iconbtn themebtn" type="button" data-themebtn aria-label="切换明暗" title="切换明暗"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button>
+</div>
+</header>
+<main class="s-main k-article"><div class="s-kicker">知识库 · 模型图谱</div><h1 class="s-title">扩散模型技术演进史</h1><p class="k-dek">从 DDPM 到 DiT 与流匹配：扩散模型七年间的关键节点，只讲原理与里程碑。</p><div class="k-body"><h3>2015–2020：前扩散时代</h3><p>生成对抗网络（GAN，2014）主导图像生成：一步生成、质量高，但训练不稳定、模式坍缩。变分自编码器（VAE）提供另一条概率路线。这一时期为「生成模型 = 概率分布建模」的思想奠基。</p><h3>2020：DDPM 奠基</h3><p>Ho 等人的《Denoising Diffusion Probabilistic Models》（arXiv:2006.11239）确立现代扩散范式：前向加噪、反向去噪，训练目标简单稳定。图像生成从此进入「逐步去噪」时代。</p><h3>2021–2022：采样加速与引导</h3><p>DDIM（Song et al.）把去噪变成确定性过程，采样大幅加速；CFG（Ho &amp; Salimans）解决「提示词服从度」调节问题，成为可控生成的关键旋钮。潜在扩散（Rombach et al.，Latent Diffusion / Stable Diffusion）把扩散搬进 VAE 潜空间，让消费级显卡跑得动——扩散平民化的转折点。</p><h3>2022–2023：架构与生态爆发</h3><p>U-Net 主干成熟；ControlNet（结构条件）、IP-Adapter（图像条件）、LoRA（轻量微调）构成「条件控制 + 个性化」生态。文本编码器从 CLIP 走向 T5 组合。</p><h3>2023–2024：DiT 与流匹配</h3><p>DiT（Peebles &amp; Xie，Scalable Diffusion Models with Transformers）证明 Transformer 块可替代 U-Net；流匹配（Lipman et al.）与 Rectified Flow（Liu et al.）提供更直接的训练目标。SD3 与 Flux 采用这一路线：文字渲染、空间一致性显著增强。蒸馏（LCM、Turbo、Hyper-SD）把步数压到 4–8。</p><h3>2024–2026：多模态与 Agent 化</h3><p>图像生成与视频、3D、世界模型边界融合；MCP/CLI/API 让 Agent 直接调用生图能力；合规与标识成为议题（中国《标识办法》2025 施行）。</p><h3>一条主线</h3><p>七年间的主线是「从能生成，到能控制，到能又快又好」：DDPM 解决能生成，CFG/ControlNet 解决能控制，蒸馏/流匹配/DiT 解决又快又好。</p></div><p class="s-note"><a href="/models/">返回模型图谱</a></p></main><footer class="site-foot">
+<div class="sf-left">© 2026 尘画 · <a href="https://chenhua.net">chenhua.net</a></div>
+<nav class="sf-nav" aria-label="站内导航"><a href="https://chenhua.net/">主站</a><a href="https://ai.chenhua.net/" class="on" aria-current="page">AI 画图</a><a href="https://painting.chenhua.net/">学画画</a><a href="https://paint.chenhua.net/">绘画史</a><a href="https://photography.chenhua.net/">学拍照</a><a href="https://photo.chenhua.net/">摄影史</a><a href="https://chenhua.net/images/">图片库</a><a href="https://netcn.org/">导航</a></nav>
+<div class="sf-right"><a href="/legal/">免责条款</a></div>
+</footer>
+<nav class="tabbar site-tabbar" aria-label="移动导航"><a href="https://chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg></span><span class="tab-label">主站</span></a><a href="https://ai.chenhua.net/" class="tab on" aria-current="page"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6L12 3Z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg></span><span class="tab-label">AI 画图</span></a><a href="https://painting.chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m14 4 6 6-8.8 8.8a3 3 0 0 1-4.2 0l-1.8-1.8a3 3 0 0 1 0-4.2L14 4Z"/><path d="m5 19 3-3"/></svg></span><span class="tab-label">学画画</span></a><a href="https://paint.chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.4"/><path d="m21 15-4.5-4.5L7 20"/></svg></span><span class="tab-label">绘画史</span></a><a href="https://photography.chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.4 3.7 3.5 6.1M3.7 8.4l6.1 3.5M3.7 15.6l6.1-3.5M8.4 20.3l3.5-6.1M15.6 20.3l-3.5-6.1M20.3 15.6l-6.1-3.5M20.3 8.4l-6.1 3.5M15.6 3.7l-3.5 6.1"/></svg></span><span class="tab-label">学拍照</span></a><a href="https://photo.chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l1.5-2h7L17 7h3v12H4z"/><circle cx="12" cy="13" r="3.4"/></svg></span><span class="tab-label">摄影史</span></a><a href="https://chenhua.net/images/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.4"/><path d="m21 15-5-5L5 21"/></svg></span><span class="tab-label">图片库</span></a><a href="https://netcn.org/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg></span><span class="tab-label">导航</span></a></nav>
+</div>
+<script src="/assets/site.js?v=20261203i"></script>
+</body></html>
