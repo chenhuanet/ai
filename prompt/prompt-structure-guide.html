@@ -17,12 +17,20 @@
 <meta property="og:url" content="https://ai.chenhua.net/prompt/prompt-structure-guide.html">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="/assets/img/prompt-prompt-structure-guide.jpg">
+<meta name="twitter:image" content="/assets/img/prompt-prompt-structure-guide.jpg">
+<link rel="preconnect" href="https://19century.chenhua.net">
+<link rel="preconnect" href="https://20century.chenhua.net">
+<link rel="preconnect" href="https://21century.chenhua.net">
+<link rel="preconnect" href="https://pre19century.chenhua.net">
+<meta name="twitter:card" content="summary_large_image">
 <script>(function(){try{var t=localStorage.getItem("chenhua-theme")||"";if(t!=="light"&&t!=="dark"){var m=document.cookie.match(/(?:^|; )chenhua-theme=([^;]*)/);t=m?decodeURIComponent(m[1]):""}if(t!=="light"&&t!=="dark")t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 <link rel="stylesheet" href="/assets/app.css?v=20261203i">
 <link rel="stylesheet" href="/assets/static.css?v=20261203i">
 <link rel="stylesheet" href="/assets/ui.css?v=20261203i">
 </head>
 <body class="static-body" data-site="ai" data-lang="zh">
+<a class="skip" href="#main">跳到主内容</a>
 <div class="s-shell">
 <header class="appbar s-appbar">
 <a class="brand" href="https://ai.chenhua.net/" aria-label="AI 画图"><img class="leaf-mark brand-mark" src="/assets/leaf/joy.svg" width="30" height="30" alt="" aria-hidden="true" decoding="async"><span class="wm"><span class="wm-lite">出</span><span class="wm-strong">尘</span><span class="wm-lite">入</span><span class="wm-strong">画</span></span><span class="wm-en">Frame &amp; Grain</span><span class="sub">生成、方法与声明</span></a>
@@ -32,7 +40,7 @@
 <button class="iconbtn themebtn" type="button" data-themebtn aria-label="切换明暗" title="切换明暗"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button>
 </div>
 </header>
-<main class="s-main k-article"><div class="s-kicker">知识库 · 提示词</div><h1 class="s-title">提示词结构模板</h1><p class="k-dek">可复用的提示词骨架：主体、场景、光线、风格、媒介、排除，六段按需组合。</p><figure class="k-figure kb-hero"><img src="/assets/img/prompt-prompt-structure-guide.jpg" alt="File:Weihnachten, Schriftzug &quot;MERRY XMAS&quot; -- 2020 -- 3710.jp" loading="lazy" decoding="async"><figcaption>File:Weihnachten, Schriftzug &quot;MERRY XMAS&quot; -- 2020 -- 3710.jp · Dietmar Rabich · CC BY-SA 4.0 · <a href="https://upload.wikimedia.org/wikipedia/commons/b/b7/Weihnachten%2C_Schriftzug_%22MERRY_XMAS%22_--_2020_--_3710.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original" rel="noopener" target="_blank">来源</a></figcaption></figure><div class="k-body"><h3>六段骨架</h3><p>1. <strong>主体</strong>：画面里有什么（物件、人物、数量、材质、状态）； 2. <strong>场景</strong>：在哪里（环境、时间、天气、背景元素）； 3. <strong>光线</strong>：光从哪来（方向、质感、色温、强度）； 4. <strong>风格</strong>：什么调性（写实/水彩/赛博朋克/胶片感——用可识别的风格词，不点名在世艺术家）； 5. <strong>媒介</strong>：什么形式（照片/插画/3D 渲染/油画）； 6. <strong>排除</strong>：不要什么（文字、水印、多余的人手、过度锐化）。</p><h3>模板示例</h3><p>「（主体）一块蒙尘的玻璃斜靠在旧木台上，（场景）深灰墙面背景，（光线）低角度暖光从左侧掠过，（风格）博物馆式布光的静物摄影，（媒介）大幅面照片，（排除）无文字、无人物」</p><h3>使用原则</h3><ul><li>六段不是必填六项：简单图 2–3 段够，复杂图全上；</li><li>每段只写「约束」，不写「愿望」（「好看」不是约束）；</li><li>段与段之间用逗号或换行分隔（SD 系）；MJ 用自然语言 + 旗标。</li></ul><h3>失败定位</h3><p>出图不对时按段排查：主体错 → 改第 1 段；光错 → 改第 3 段；风格跑偏 → 改第 4 段。不要整段重写。</p></div><p class="s-note"><a href="/prompt/">返回提示词</a></p></main><footer class="site-foot">
+<main class="s-main k-article"><div class="s-kicker">知识库 · 提示词</div><h1 class="s-title">提示词结构模板</h1><p class="k-dek">可复用的提示词骨架：主体、场景、光线、风格、媒介、排除，六段按需组合。</p><figure class="k-figure kb-hero"><img src="/assets/img/prompt-prompt-structure-guide.jpg" alt="Weihnachten, Schriftzug &quot;MERRY XMAS&quot; -- 2020 -- 3710.jp" loading="lazy" decoding="async"><figcaption>Weihnachten, Schriftzug &quot;MERRY XMAS&quot; -- 2020 -- 3710.jp · Dietmar Rabich · CC BY-SA 4.0 · <a href="https://upload.wikimedia.org/wikipedia/commons/b/b7/Weihnachten%2C_Schriftzug_%22MERRY_XMAS%22_--_2020_--_3710.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original" rel="noopener" target="_blank">来源</a></figcaption></figure><div class="k-body"><h2>六段骨架</h2><p>1. <strong>主体</strong>：画面里有什么（物件、人物、数量、材质、状态）； 2. <strong>场景</strong>：在哪里（环境、时间、天气、背景元素）； 3. <strong>光线</strong>：光从哪来（方向、质感、色温、强度）； 4. <strong>风格</strong>：什么调性（写实/水彩/赛博朋克/胶片感——用可识别的风格词，不点名在世艺术家）； 5. <strong>媒介</strong>：什么形式（照片/插画/3D 渲染/油画）； 6. <strong>排除</strong>：不要什么（文字、水印、多余的人手、过度锐化）。</p><h2>模板示例</h2><p>「（主体）一块蒙尘的玻璃斜靠在旧木台上，（场景）深灰墙面背景，（光线）低角度暖光从左侧掠过，（风格）博物馆式布光的静物摄影，（媒介）大幅面照片，（排除）无文字、无人物」</p><h2>使用原则</h2><ul><li>六段不是必填六项：简单图 2–3 段够，复杂图全上；</li><li>每段只写「约束」，不写「愿望」（「好看」不是约束）；</li><li>段与段之间用逗号或换行分隔（SD 系）；MJ 用自然语言 + 旗标。</li></ul><h2>失败定位</h2><p>出图不对时按段排查：主体错 → 改第 1 段；光错 → 改第 3 段；风格跑偏 → 改第 4 段。不要整段重写。</p></div><p class="s-note"><a href="/prompt/">返回提示词</a></p></main><footer class="site-foot">
 <div class="sf-left">© 2026 尘画 · <a href="https://chenhua.net">chenhua.net</a></div>
 <nav class="sf-nav" aria-label="站内导航"><a href="https://chenhua.net/">主站</a><a href="https://ai.chenhua.net/" class="on" aria-current="page">AI 画图</a><a href="https://painting.chenhua.net/">学画画</a><a href="https://paint.chenhua.net/">绘画史</a><a href="https://photography.chenhua.net/">学拍照</a><a href="https://photo.chenhua.net/">摄影史</a><a href="https://chenhua.net/images/">图片库</a><a href="https://netcn.org/">导航</a></nav>
 <div class="sf-right"><a href="/legal/">免责条款</a></div>

@@ -17,12 +17,20 @@
 <meta property="og:url" content="https://ai.chenhua.net/basics/lora-weight.html">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="/assets/diagrams/ai-basics-lora-weight.svg">
+<meta name="twitter:image" content="/assets/diagrams/ai-basics-lora-weight.svg">
+<link rel="preconnect" href="https://19century.chenhua.net">
+<link rel="preconnect" href="https://20century.chenhua.net">
+<link rel="preconnect" href="https://21century.chenhua.net">
+<link rel="preconnect" href="https://pre19century.chenhua.net">
+<meta name="twitter:card" content="summary_large_image">
 <script>(function(){try{var t=localStorage.getItem("chenhua-theme")||"";if(t!=="light"&&t!=="dark"){var m=document.cookie.match(/(?:^|; )chenhua-theme=([^;]*)/);t=m?decodeURIComponent(m[1]):""}if(t!=="light"&&t!=="dark")t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 <link rel="stylesheet" href="/assets/app.css?v=20261203i">
 <link rel="stylesheet" href="/assets/static.css?v=20261203i">
 <link rel="stylesheet" href="/assets/ui.css?v=20261203i">
 </head>
 <body class="static-body" data-site="ai" data-lang="zh">
+<a class="skip" href="#main">跳到主内容</a>
 <div class="s-shell">
 <header class="appbar s-appbar">
 <a class="brand" href="https://ai.chenhua.net/" aria-label="AI 画图"><img class="leaf-mark brand-mark" src="/assets/leaf/joy.svg" width="30" height="30" alt="" aria-hidden="true" decoding="async"><span class="wm"><span class="wm-lite">出</span><span class="wm-strong">尘</span><span class="wm-lite">入</span><span class="wm-strong">画</span></span><span class="wm-en">Frame &amp; Grain</span><span class="sub">生成、方法与声明</span></a>
@@ -32,7 +40,7 @@
 <button class="iconbtn themebtn" type="button" data-themebtn aria-label="切换明暗" title="切换明暗"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button>
 </div>
 </header>
-<main class="s-main k-article"><div class="s-kicker">知识库 · 基础概念</div><h1 class="s-title">LoRA 权重</h1><p class="k-dek">控制 LoRA 影响强度的旋钮；0.6–0.8 常见，过高会「烧」画面，多个 LoRA 要平衡。</p><figure class="k-figure kb-hero"><img src="/assets/diagrams/ai-basics-lora-weight.svg" alt="LoRA 权重" loading="lazy" decoding="async"><figcaption>LoRA 权重 · 尘画自制示意图</figcaption></figure><div class="k-body"><h3>定义</h3><p>LoRA 权重（lora weight）是推理时控制「这个 LoRA 影响多大」的参数：把 LoRA 的低秩调整量按权重缩放后加到主模型上。常见 0.6–0.8；1.0 表示全强度。</p><h3>机制</h3><p>LoRA 文件里存的是低秩矩阵（A·B），推理时计算 ΔW = alpha/rank × A·B，再乘权重 w 加到主权重。w 越大，LoRA 特征越强：0.3–0.5 轻微影响，0.6–0.8 正常，1.0 全强度（易过火）。多个 LoRA 叠加时，每个独立缩放，总影响是叠加——需要平衡（如风格 0.7 + 人物 0.6）。</p><h3>关键参数</h3><ul><li>权重值：0.6–0.8 常见；</li><li>多 LoRA 平衡：总和不宜过大（&gt;1.5 易冲突）；</li><li>触发词配合：权重与触发词共同决定特征是否显现。</li></ul><h3>失效条件与误区</h3><p>「权重越高效果越强」是误区：&gt;1.0 常见画面「烧」焦（色彩过饱和、结构变形、细节油腻）。多 LoRA 权重总和过大：特征打架。LoRA 权重与 rank/alpha 是两层：rank/alpha 决定训练容量，权重决定推理强度。</p><h3>跨平台别名</h3><p>LoRA weight、lora 权重、强度；ComfyUI 用 LoraLoader 的 strength 参数；A1111 用 &lt;lora:xxx:0.8&gt; 语法。</p><h3>来源</h3><ul><li>见「LoRA」条目。</li></ul></div><p class="s-note"><a href="/basics/">返回基础概念</a></p></main><footer class="site-foot">
+<main class="s-main k-article"><div class="s-kicker">知识库 · 基础概念</div><h1 class="s-title">LoRA 权重</h1><p class="k-dek">控制 LoRA 影响强度的旋钮；0.6–0.8 常见，过高会「烧」画面，多个 LoRA 要平衡。</p><figure class="k-figure kb-hero"><img src="/assets/diagrams/ai-basics-lora-weight.svg" alt="LoRA 权重" loading="lazy" decoding="async"><figcaption>LoRA 权重 · 尘画自制示意图</figcaption></figure><div class="k-body"><h2>定义</h2><p>LoRA 权重（lora weight）是推理时控制「这个 LoRA 影响多大」的参数：把 LoRA 的低秩调整量按权重缩放后加到主模型上。常见 0.6–0.8；1.0 表示全强度。</p><h2>机制</h2><p>LoRA 文件里存的是低秩矩阵（A·B），推理时计算 ΔW = alpha/rank × A·B，再乘权重 w 加到主权重。w 越大，LoRA 特征越强：0.3–0.5 轻微影响，0.6–0.8 正常，1.0 全强度（易过火）。多个 LoRA 叠加时，每个独立缩放，总影响是叠加——需要平衡（如风格 0.7 + 人物 0.6）。</p><h2>关键参数</h2><ul><li>权重值：0.6–0.8 常见；</li><li>多 LoRA 平衡：总和不宜过大（&gt;1.5 易冲突）；</li><li>触发词配合：权重与触发词共同决定特征是否显现。</li></ul><h2>失效条件与误区</h2><p>「权重越高效果越强」是误区：&gt;1.0 常见画面「烧」焦（色彩过饱和、结构变形、细节油腻）。多 LoRA 权重总和过大：特征打架。LoRA 权重与 rank/alpha 是两层：rank/alpha 决定训练容量，权重决定推理强度。</p><h2>跨平台别名</h2><p>LoRA weight、lora 权重、强度；ComfyUI 用 LoraLoader 的 strength 参数；A1111 用 &lt;lora:xxx:0.8&gt; 语法。</p><h2>来源</h2><ul><li>见「LoRA」条目。</li></ul></div><p class="s-note"><a href="/basics/">返回基础概念</a></p></main><footer class="site-foot">
 <div class="sf-left">© 2026 尘画 · <a href="https://chenhua.net">chenhua.net</a></div>
 <nav class="sf-nav" aria-label="站内导航"><a href="https://chenhua.net/">主站</a><a href="https://ai.chenhua.net/" class="on" aria-current="page">AI 画图</a><a href="https://painting.chenhua.net/">学画画</a><a href="https://paint.chenhua.net/">绘画史</a><a href="https://photography.chenhua.net/">学拍照</a><a href="https://photo.chenhua.net/">摄影史</a><a href="https://chenhua.net/images/">图片库</a><a href="https://netcn.org/">导航</a></nav>
 <div class="sf-right"><a href="/legal/">免责条款</a></div>

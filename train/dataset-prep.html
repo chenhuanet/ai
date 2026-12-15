@@ -17,12 +17,20 @@
 <meta property="og:url" content="https://ai.chenhua.net/train/dataset-prep.html">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="/assets/img/train-dataset-prep.jpg">
+<meta name="twitter:image" content="/assets/img/train-dataset-prep.jpg">
+<link rel="preconnect" href="https://19century.chenhua.net">
+<link rel="preconnect" href="https://20century.chenhua.net">
+<link rel="preconnect" href="https://21century.chenhua.net">
+<link rel="preconnect" href="https://pre19century.chenhua.net">
+<meta name="twitter:card" content="summary_large_image">
 <script>(function(){try{var t=localStorage.getItem("chenhua-theme")||"";if(t!=="light"&&t!=="dark"){var m=document.cookie.match(/(?:^|; )chenhua-theme=([^;]*)/);t=m?decodeURIComponent(m[1]):""}if(t!=="light"&&t!=="dark")t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 <link rel="stylesheet" href="/assets/app.css?v=20261203i">
 <link rel="stylesheet" href="/assets/static.css?v=20261203i">
 <link rel="stylesheet" href="/assets/ui.css?v=20261203i">
 </head>
 <body class="static-body" data-site="ai" data-lang="zh">
+<a class="skip" href="#main">跳到主内容</a>
 <div class="s-shell">
 <header class="appbar s-appbar">
 <a class="brand" href="https://ai.chenhua.net/" aria-label="AI 画图"><img class="leaf-mark brand-mark" src="/assets/leaf/joy.svg" width="30" height="30" alt="" aria-hidden="true" decoding="async"><span class="wm"><span class="wm-lite">出</span><span class="wm-strong">尘</span><span class="wm-lite">入</span><span class="wm-strong">画</span></span><span class="wm-en">Frame &amp; Grain</span><span class="sub">生成、方法与声明</span></a>
@@ -32,7 +40,7 @@
 <button class="iconbtn themebtn" type="button" data-themebtn aria-label="切换明暗" title="切换明暗"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button>
 </div>
 </header>
-<main class="s-main k-article"><div class="s-kicker">知识库 · 训练</div><h1 class="s-title">数据集准备</h1><p class="k-dek">数量、多样性、干净度、分辨率：训练数据的四道门槛与清洗流程。</p><figure class="k-figure kb-hero"><img src="/assets/img/train-dataset-prep.jpg" alt="File:Wiki-Green Survey and Data Collection 17.jpg" loading="lazy" decoding="async"><figcaption>File:Wiki-Green Survey and Data Collection 17.jpg · Jwale2 · CC BY-SA 4.0 · <a href="https://upload.wikimedia.org/wikipedia/commons/c/c6/Wiki-Green_Survey_and_Data_Collection_17.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original" rel="noopener" target="_blank">来源</a></figcaption></figure><div class="k-body"><h3>四道门槛</h3><p>1. <strong>数量</strong>：角色 20–50 张、风格 50–200 张、物体 15–40 张是常见起点；宁少勿脏； 2. <strong>多样性</strong>：同一对象覆盖不同角度、光照、表情、背景；单一角度堆图 = 模型只记一张脸； 3. <strong>干净度</strong>：主体清楚、背景不过度干扰、无水印/logo、无低清模糊； 4. <strong>分辨率</strong>：匹配目标模型训练分辨率（SD1.5 用 512 系、SDXL 用 1024 系），过大裁切、过小弃用。</p><h3>清洗流程</h3><p>1. 收集候选图（几十到上百张）； 2. 初筛：去水印/logo、去低清、去与主题无关； 3. 去重：相似图（同角度同表情）留一张； 4. 多样性检查：角度/光照/表情覆盖够吗？不够补； 5. 裁切/缩放：统一到目标分辨率； 6. 组织目录：图片 + 每图 caption（txt）。</p><h3>数据来源注意</h3><ul><li>商用训练数据要确认来源许可（自己拍的/授权的/PD 的）；</li><li>训练含真人的数据涉及肖像权，商用要授权；</li><li>不用来路不明的数据集（版权与合规风险）。</li></ul></div><p class="s-note"><a href="/train/">返回训练</a></p></main><footer class="site-foot">
+<main class="s-main k-article"><div class="s-kicker">知识库 · 训练</div><h1 class="s-title">数据集准备</h1><p class="k-dek">数量、多样性、干净度、分辨率：训练数据的四道门槛与清洗流程。</p><figure class="k-figure kb-hero"><img src="/assets/img/train-dataset-prep.jpg" alt="Wiki-Green Survey and Data Collection 17" loading="lazy" decoding="async"><figcaption>Wiki-Green Survey and Data Collection 17 · Jwale2 · CC BY-SA 4.0 · <a href="https://upload.wikimedia.org/wikipedia/commons/c/c6/Wiki-Green_Survey_and_Data_Collection_17.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original" rel="noopener" target="_blank">来源</a></figcaption></figure><div class="k-body"><h2>四道门槛</h2><p>1. <strong>数量</strong>：角色 20–50 张、风格 50–200 张、物体 15–40 张是常见起点；宁少勿脏； 2. <strong>多样性</strong>：同一对象覆盖不同角度、光照、表情、背景；单一角度堆图 = 模型只记一张脸； 3. <strong>干净度</strong>：主体清楚、背景不过度干扰、无水印/logo、无低清模糊； 4. <strong>分辨率</strong>：匹配目标模型训练分辨率（SD1.5 用 512 系、SDXL 用 1024 系），过大裁切、过小弃用。</p><h2>清洗流程</h2><p>1. 收集候选图（几十到上百张）； 2. 初筛：去水印/logo、去低清、去与主题无关； 3. 去重：相似图（同角度同表情）留一张； 4. 多样性检查：角度/光照/表情覆盖够吗？不够补； 5. 裁切/缩放：统一到目标分辨率； 6. 组织目录：图片 + 每图 caption（txt）。</p><h2>数据来源注意</h2><ul><li>商用训练数据要确认来源许可（自己拍的/授权的/PD 的）；</li><li>训练含真人的数据涉及肖像权，商用要授权；</li><li>不用来路不明的数据集（版权与合规风险）。</li></ul></div><p class="s-note"><a href="/train/">返回训练</a></p></main><footer class="site-foot">
 <div class="sf-left">© 2026 尘画 · <a href="https://chenhua.net">chenhua.net</a></div>
 <nav class="sf-nav" aria-label="站内导航"><a href="https://chenhua.net/">主站</a><a href="https://ai.chenhua.net/" class="on" aria-current="page">AI 画图</a><a href="https://painting.chenhua.net/">学画画</a><a href="https://paint.chenhua.net/">绘画史</a><a href="https://photography.chenhua.net/">学拍照</a><a href="https://photo.chenhua.net/">摄影史</a><a href="https://chenhua.net/images/">图片库</a><a href="https://netcn.org/">导航</a></nav>
 <div class="sf-right"><a href="/legal/">免责条款</a></div>
