@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0d0c0b">
 <title>本地部署入门 · AI 画图</title>
-<meta name="description" content="判断你的硬件能跑什么模型，装好环境，让第一张图在本地生成。">
+<meta name="description" content="判断自己该不该本地部署，选硬件、装环境、跑通第一张本地图，再认识模型文件、显存与推理优化。">
 <link rel="canonical" href="https://ai.chenhua.net/learn/local-deployment.html">
 <link rel="alternate" hreflang="zh-CN" href="https://ai.chenhua.net/learn/local-deployment.html">
 <link rel="alternate" hreflang="en" href="https://ai.chenhua.net/en/learn/local-deployment.html">
@@ -13,7 +13,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/leaf/favicon.svg">
 <meta property="og:type" content="website">
 <meta property="og:title" content="本地部署入门 · AI 画图">
-<meta property="og:description" content="判断你的硬件能跑什么模型，装好环境，让第一张图在本地生成。">
+<meta property="og:description" content="判断自己该不该本地部署，选硬件、装环境、跑通第一张本地图，再认识模型文件、显存与推理优化。">
 <meta property="og:url" content="https://ai.chenhua.net/learn/local-deployment.html">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
@@ -40,7 +40,7 @@
 <button class="iconbtn themebtn" type="button" data-themebtn aria-label="切换明暗" title="切换明暗"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button>
 </div>
 </header>
-<main class="s-main k-article"><div class="s-kicker">入门路径 · 入门路径</div><h1 class="s-title">本地部署入门</h1><p class="k-dek">判断你的硬件能跑什么模型，装好环境，让第一张图在本地生成。</p><figure class="k-figure kb-hero"><img src="/assets/img/learn-local-deployment.jpg" alt="JR-Kyushu-Bus 334-2944Y" loading="lazy" decoding="async"><figcaption>JR-Kyushu-Bus 334-2944Y · Kitakyushuhamojiko · CC BY-SA 4.0 · <a href="https://upload.wikimedia.org/wikipedia/commons/5/53/JR-Kyushu-Bus_334-2944Y.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original" rel="noopener" target="_blank">来源</a></figcaption></figure><div class="k-body"><h2>这条路解决什么问题</h2><p>云端服务有排队、配额与风格限制；本地部署让你拿到完全控制权，但门槛在硬件与环境。这条路先把「你的显卡能跑什么」讲清楚，再走安装与首图。</p><h2>第一步：看硬件</h2><p>先看显存，再看架构。显存决定能装下多大的模型与多高的分辨率；架构决定能不能跑（NVIDIA CUDA 生态最完整，AMD 与 Apple 各有路径，Intel 有专门的优化栈）。查你的显卡型号，对照显存-模型大小速查表（见「本地部署」板块）。</p><h2>第二步：选安装方式</h2><p>三条路：整合包（最简单，解压即用，适合 Windows 新手）、官方仓库（最灵活，适合想理解每一步的人）、云平台（不买硬件，按小时租 GPU，适合偶尔用）。新手先走整合包。</p><h2>第三步：装环境</h2><p>Python 版本、CUDA 版本、依赖冲突是本地部署最常见的三个坑。用整合包可以绕开大部分；走官方路线时按项目文档逐条装，不要混用不同版本的 PyTorch。</p><h2>第四步：跑第一张图</h2><p>加载一个基础模型，用与云端相同的提示词跑一次，对比云端结果。本地出图后，你的控制项多了：采样器、步数、CFG、种子、分辨率、批量。这一步是理解「参数」的起点。</p><h2>判断标准</h2><p>能在本地稳定出图、能改一个参数并说出预期变化，你就过了这一关。进入下一站：ComfyUI 工作流。</p></div><p class="s-note"><a href="/learn/">返回入门路径</a></p></main><footer class="site-foot">
+<main class="s-main k-article"><div class="s-kicker">入门路径 · 入门路径</div><h1 class="s-title">本地部署入门</h1><p class="k-dek">判断自己该不该本地部署，选硬件、装环境、跑通第一张本地图，再认识模型文件、显存与推理优化。</p><figure class="k-figure kb-hero"><img src="/assets/img/learn-local-deployment.jpg" alt="JR-Kyushu-Bus 334-2944Y" loading="lazy" decoding="async"><figcaption>JR-Kyushu-Bus 334-2944Y · Kitakyushuhamojiko · CC BY-SA 4.0 · <a href="https://upload.wikimedia.org/wikipedia/commons/5/53/JR-Kyushu-Bus_334-2944Y.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original" rel="noopener" target="_blank">来源</a></figcaption></figure><div class="k-body"><h2>这条路解决什么问题</h2><p>网页服务够用的时候，为什么还要本地部署？因为本地能离线、能装任意模型与 LoRA、能精确控制参数、能批量跑工作流。但本地部署也有硬件门槛、安装坑与维护成本。这条路先帮你补上参数基础、认识模型家族，再判断「该不该本地」，然后一步步装好、量化加速、排查故障，最后跑通一条本地工作流。<strong>不鼓励为了跟风而部署</strong>：第 6 阶段第 1 课会先给出硬件与需求判断表。</p><h2>路线说明</h2><p>先修第 1 阶段第 4 课「模型家族与形态」；接着是第 4 阶段前 5 课（种子、步数采样器、CFG、尺寸、图生图），把参数的因果搞清楚；然后是第 5 阶段的 SD 家族、Flux 家族与模型文件组件三课；主体是第 6 阶段全部 12 课：硬件显存、环境搭建、安装路径、量化、推理加速、部署排错、WebUI 系工具、ComfyUI 入门与进阶、API 自动化、工具选型与阶段练习；最后以第 9 阶段第 1 课排错方法论收束。</p><h2>不覆盖什么</h2><p>这条路不教 LoRA 训练（见「训练定制」路线），也不涉及商用授权与合规判断（见「商用生产」路线）；ComfyUI 只讲到入门与进阶工作流，不展开高级插件生态。</p></div><div class="route-order"><h2>这条路线学这些课</h2><ol><li class="route-lesson"><a class="course-lesson" href="/course/s1-04-model-families.html"><span class="cl-no">1-4</span><span class="cl-title">模型家族与形态：四大家族、两种路线</span></a></li></ol></div><p class="s-note"><a href="/learn/">返回入门路径</a></p></main><footer class="site-foot">
 <div class="sf-left">© 2026 尘画 · <a href="https://chenhua.net">chenhua.net</a></div>
 <nav class="sf-nav" aria-label="站内导航"><a href="https://chenhua.net/">主站</a><a href="https://ai.chenhua.net/" class="on" aria-current="page">AI 画图</a><a href="https://painting.chenhua.net/">学画画</a><a href="https://paint.chenhua.net/">绘画史</a><a href="https://photography.chenhua.net/">学拍照</a><a href="https://photo.chenhua.net/">摄影史</a><a href="https://chenhua.net/images/">图片库</a></nav>
 <div class="sf-right"><a href="/legal/">免责条款</a></div>
