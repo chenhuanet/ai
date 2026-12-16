@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0c0b">
+<title>步数与采样器：去噪走多少步、怎么走 · AI 画图</title>
+<meta name="description" content="步数决定去噪走几步，采样器决定每一步怎么走；二者要一起看，还要先分清普通模型与蒸馏模型。">
+<link rel="canonical" href="https://ai.chenhua.net/course/s4-02-steps-sampler.html">
+<link rel="alternate" hreflang="zh-CN" href="https://ai.chenhua.net/course/s4-02-steps-sampler.html">
+<link rel="alternate" hreflang="en" href="https://ai.chenhua.net/en/course/s4-02-steps-sampler.html">
+<link rel="alternate" hreflang="x-default" href="https://ai.chenhua.net/course/s4-02-steps-sampler.html">
+<link rel="icon" type="image/svg+xml" href="/assets/leaf/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="步数与采样器：去噪走多少步、怎么走 · AI 画图">
+<meta property="og:description" content="步数决定去噪走几步，采样器决定每一步怎么走；二者要一起看，还要先分清普通模型与蒸馏模型。">
+<meta property="og:url" content="https://ai.chenhua.net/course/s4-02-steps-sampler.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="/assets/diagrams/ai-course-steps-sampler.svg">
+<meta name="twitter:image" content="/assets/diagrams/ai-course-steps-sampler.svg">
+<link rel="preconnect" href="https://19century.chenhua.net">
+<link rel="preconnect" href="https://20century.chenhua.net">
+<link rel="preconnect" href="https://21century.chenhua.net">
+<link rel="preconnect" href="https://pre19century.chenhua.net">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var t=localStorage.getItem("chenhua-theme")||"";if(t!=="light"&&t!=="dark"){var m=document.cookie.match(/(?:^|; )chenhua-theme=([^;]*)/);t=m?decodeURIComponent(m[1]):""}if(t!=="light"&&t!=="dark")t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/app.css?v=20261203i">
+<link rel="stylesheet" href="/assets/static.css?v=20261203i">
+<link rel="stylesheet" href="/assets/ui.css?v=20261203i">
+</head>
+<body class="static-body" data-site="ai" data-lang="zh">
+<a class="skip" href="#main">跳到主内容</a>
+<div class="s-shell">
+<header class="appbar s-appbar">
+<a class="brand" href="https://ai.chenhua.net/" aria-label="AI 画图"><img class="leaf-mark brand-mark" src="/assets/leaf/joy.svg" width="30" height="30" alt="" aria-hidden="true" decoding="async"><span class="wm"><span class="wm-lite">出</span><span class="wm-strong">尘</span><span class="wm-lite">入</span><span class="wm-strong">画</span></span><span class="wm-en">Frame &amp; Grain</span><span class="sub">生成、方法与声明</span></a>
+<nav class="desknav" aria-label="站内导航"><a href="https://chenhua.net/">主站</a><a href="https://ai.chenhua.net/" class="on" aria-current="page">AI 画图</a><a href="https://painting.chenhua.net/">学画画</a><a href="https://paint.chenhua.net/">绘画史</a><a href="https://photography.chenhua.net/">学拍照</a><a href="https://photo.chenhua.net/">摄影史</a><a href="https://chenhua.net/images/">图片库</a></nav>
+<div class="right">
+<a class="langbtn" href="/en/course/s4-02-steps-sampler.html" data-lang-link aria-label="切换到英文" title="切换到英文"><span class="langbtn-txt">EN</span></a>
+<button class="iconbtn themebtn" type="button" data-themebtn aria-label="切换明暗" title="切换明暗"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button>
+</div>
+</header>
+<main class="s-main k-article lesson-page"><div class="s-kicker">课程 · 参数与控制：从碰运气到可控</div><h1 class="s-title">步数与采样器：去噪走多少步、怎么走</h1><p class="k-dek">步数决定去噪走几步，采样器决定每一步怎么走；二者要一起看，还要先分清普通模型与蒸馏模型。</p><figure class="k-figure kb-hero"><img src="/assets/diagrams/ai-course-steps-sampler.svg" alt="步数、采样器与蒸馏模型步数口径对照示意图" loading="lazy" decoding="async"><figcaption>步数、采样器与蒸馏模型步数口径对照示意图 · 尘画自制示意图</figcaption></figure><div class="course-goals"><h2>本课目标</h2><ul><li>解释步数过少、适中、过多的画面差别</li><li>说明采样器的作用，并养成固定采样器做对照的习惯</li><li>识别 LCM、Turbo 一类蒸馏模型的不同步数口径</li></ul></div><div class="k-body"><h2>本课目标</h2><p>学会用步数和采样器两个旋钮控制「去噪过程」，知道什么时候该加步数、什么时候该停手，也不被蒸馏模型的参数口径弄糊涂。</p><h2>先修与准备</h2><ul><li>完成上一课的种子对照，手里有参数日志。</li><li>打开任意一个支持调节步数与采样器的生成界面。</li></ul><h2>核心讲解</h2><p><strong>步数（Steps）</strong> 是去噪循环的次数。每多一步，模型就多修一次细节。步数太少时，画面发脏、轮廓不完整、光影块状；适中时结构与细节平衡；继续加步数收益越来越小，耗时却线性上升，有些采样器还会在高步数下过锐或出现颗粒。</p><p><strong>采样器（Sampler）</strong> 决定每一步怎么从噪声里「迈出去」。常见名字里有 Euler、DPM++、uniPC 等家族。不同采样器的收敛速度、细节倾向和稳定性不同：有的十几步就稳定，有的需要更多步。做对照时，先固定一种采样器，把步数试到稳定；再看是否需要换采样器。</p><p><strong>蒸馏模型（如 LCM、Turbo 类）</strong> 是把多步去噪压缩成少步的模型。它们通常 4–8 步就能出图，引导强度也往往更低或固定为 1。拿普通模型的 30 步去跑蒸馏模型，不是更好，而是白费时间甚至画坏。</p><h2>上手步骤</h2><p>1. 用上一课写好的提示词与种子，设为 8 步、默认采样器，生成第 1 张。 2. 保持其他不变，改为 20 步，生成第 2 张；再改为 40 步，生成第 3 张。 3. 对比三张：细节、轮廓、背景纹理分别在什么时候稳定下来。 4. 回到 20 步，换一个采样器，生成第 4 张，记录差别。 5. 去模型说明页查一次推荐步数，和你的实验结论对照。</p><h2>示例</h2><p>&gt; 普通模型、同一提示词与种子： &gt; 8 步：杯口边缘毛糙，木纹断裂。 &gt; 20 步：边缘干净，光影过渡自然。 &gt; 40 步：细节与 20 步几乎一致，局部略显锐利，耗时约翻倍。 &gt; 结论：该模型这个主题在 20–25 步区间的性价比最高。</p><h2>常见错误与判断</h2><ul><li><strong>「步数越高越精细」</strong>：如果 20 步和 40 步肉眼差别很小，就选 20 步；多出来的时间不如用来多试几版。</li><li><strong>拿普通模型参数套蒸馏模型</strong>：先看模型卡注明的步数与 CFG 范围。</li><li><strong>换采样器却不换步数预期</strong>：有的采样器在低步数下不稳定，换它就要连带测试步数。</li></ul><h2>练习任务</h2><p>做一轮 8 / 20 / 40 步对照和一轮两个采样器对照，在参数日志里各加一列「稳定所需步数」。再挑一个蒸馏模型，用 4 步和 8 步各出一张，记录区别。</p><h2>自检与小结</h2><p>记住一句话：步数管「走多远」，采样器管「怎么走」，蒸馏模型另有一套短跑规则。下一课我们看最容易被误解的旋钮——CFG。</p><h2>来源</h2><ul><li>A 级：开源生成工具官方文档中关于 steps、samplers 与蒸馏模型的说明</li><li>B 级：站内词条「步数」「采样器」「LCM 采样器」</li></ul></div><div class="course-practice"><h2>练习任务</h2><ul><li>同一提示词与种子，做三张步数对照（例如 8 / 20 / 40 步），再用同一个种子换两种采样器各出 1 张，填写观察表。</li></ul></div><div class="course-check"><h2>自检清单</h2><ul><li>我能指出步数太少的典型表现（发脏、结构不完整）</li><li>我知道步数加到一定程度后收益递减，不必盲目加满</li><li>我能在模型卡上找到推荐的步数与采样器范围</li><li>我知道蒸馏模型通常只需 4–8 步，不能照搬普通模型的步数</li></ul></div><p class="s-note"><a href="/course/">返回课程</a></p><div class="course-nav"><a class="course-nav" href="/course/s4-01-seed-reproducibility.html">← 种子与可复现：怎样让同一张图再来一次</a><a class="course-nav" href="/course/s4-03-cfg-guidance.html">CFG 与引导强度：模型有多听提示词的话 →</a></div><p class="course-refs"><span class="cr-label">关联词条</span> <a href="/basics/steps.html">步数</a> · <a href="/basics/sampler.html">采样器</a> · <a href="/basics/lcm-sampler.html">LCM 采样器</a></p><p class="course-refs"><span class="cr-label">先修</span> <a href="/course/s4-01-seed-reproducibility.html">种子与可复现：怎样让同一张图再来一次</a></p></main><footer class="site-foot">
+<div class="sf-left">© 2026 尘画 · <a href="https://chenhua.net">chenhua.net</a></div>
+<nav class="sf-nav" aria-label="站内导航"><a href="https://chenhua.net/">主站</a><a href="https://ai.chenhua.net/" class="on" aria-current="page">AI 画图</a><a href="https://painting.chenhua.net/">学画画</a><a href="https://paint.chenhua.net/">绘画史</a><a href="https://photography.chenhua.net/">学拍照</a><a href="https://photo.chenhua.net/">摄影史</a><a href="https://chenhua.net/images/">图片库</a></nav>
+<div class="sf-right"><a href="/legal/">免责条款</a></div>
+</footer>
+<nav class="tabbar site-tabbar" aria-label="移动导航"><a href="https://chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg></span><span class="tab-label">主站</span></a><a href="https://ai.chenhua.net/" class="tab on" aria-current="page"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6L12 3Z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg></span><span class="tab-label">AI 画图</span></a><a href="https://painting.chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m14 4 6 6-8.8 8.8a3 3 0 0 1-4.2 0l-1.8-1.8a3 3 0 0 1 0-4.2L14 4Z"/><path d="m5 19 3-3"/></svg></span><span class="tab-label">学画画</span></a><a href="https://paint.chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.4"/><path d="m21 15-4.5-4.5L7 20"/></svg></span><span class="tab-label">绘画史</span></a><a href="https://photography.chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.4 3.7 3.5 6.1M3.7 8.4l6.1 3.5M3.7 15.6l6.1-3.5M8.4 20.3l3.5-6.1M15.6 20.3l-3.5-6.1M20.3 15.6l-6.1-3.5M20.3 8.4l-6.1 3.5M15.6 3.7l-3.5 6.1"/></svg></span><span class="tab-label">学拍照</span></a><a href="https://photo.chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l1.5-2h7L17 7h3v12H4z"/><circle cx="12" cy="13" r="3.4"/></svg></span><span class="tab-label">摄影史</span></a><a href="https://chenhua.net/images/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.4"/><path d="m21 15-5-5L5 21"/></svg></span><span class="tab-label">图片库</span></a></nav>
+</div>
+<script src="/assets/site.js?v=20261203i"></script>
+</body></html>
