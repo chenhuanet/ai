@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" aria-label="示意图：画幅、分辨率与构图词">
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6258"/></marker></defs>
+  <rect width="1200" height="470" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="44" font-size="24">画幅、分辨率与构图词</text>
+    <text x="60" y="70" font-size="14" fill="#6b6258">先定画幅与主体位置，再谈「更高清」</text>
+    <rect x="60" y="110" width="220" height="220" fill="#ffffff" stroke="#6b6258"/>
+    <text x="170" y="352" font-size="12" fill="#6b6258" text-anchor="middle">1:1 方图 · 主体居中</text>
+    <rect x="330" y="110" width="140" height="220" fill="#ffffff" stroke="#6b6258"/>
+    <text x="400" y="352" font-size="12" fill="#6b6258" text-anchor="middle">3:4 竖图 · 人像/海报</text>
+    <rect x="520" y="150" width="320" height="180" fill="#ffffff" stroke="#6b6258"/>
+    <text x="680" y="352" font-size="12" fill="#6b6258" text-anchor="middle">16:9 横图 · 场景/封面</text>
+    <line x1="148" y1="220" x2="192" y2="220" stroke="#9a4f43" stroke-width="1.5"/><line x1="170" y1="198" x2="170" y2="242" stroke="#9a4f43" stroke-width="1.5"/>
+    <line x1="658" y1="240" x2="702" y2="240" stroke="#9a4f43" stroke-width="1.5"/><line x1="680" y1="218" x2="680" y2="262" stroke="#9a4f43" stroke-width="1.5"/>
+    <rect x="900" y="110" width="240" height="150" rx="10" fill="#4f7186"/>
+    <text x="918" y="138" font-size="16" fill="#fff">常用构图词</text>
+    <text x="918" y="160" font-size="11" fill="#fff" opacity=".88">特写 / 中景 / 远景</text>
+    <text x="918" y="180" font-size="11" fill="#fff" opacity=".88">平视 / 俯拍 / 仰拍</text>
+    <text x="918" y="200" font-size="11" fill="#fff" opacity=".88">三分法 / 中心构图</text>
+    <text x="918" y="220" font-size="11" fill="#fff" opacity=".88">留白 / 前景遮挡</text>
+    <rect x="900" y="280" width="240" height="100" rx="10" fill="#7a6a55"/>
+    <text x="918" y="308" font-size="16" fill="#fff">分辨率的顺序</text>
+    <text x="918" y="330" font-size="11" fill="#fff" opacity=".88">先小图定构图</text>
+    <text x="918" y="350" font-size="11" fill="#fff" opacity=".88">再放大/重绘细化</text>
+    <text x="60" y="400" font-size="13" fill="#6b6258">分辨率：先确认平台支持的画幅，再选「够用的最小档」；直接上大图容易出重复结构（第 4 阶段会讲原理）。</text>
+    <text x="60" y="452" font-size="11" fill="#6b6258">尘画自制示意图 · CC BY 4.0</text>
+  </g>
+</svg>

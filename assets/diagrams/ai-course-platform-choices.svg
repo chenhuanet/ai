@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-label="示意图：选平台的三个问题">
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6258"/></marker></defs>
+  <rect width="1200" height="480" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="44" font-size="24">选平台的三个问题</text>
+    <text x="60" y="70" font-size="14" fill="#6b6258">对话式、参数面板式、专业创作台：按你要的控制项选，不按排行榜选</text>
+    <rect x="60" y="100" width="340" height="96" rx="10" fill="#4f7186"/>
+    <text x="78" y="128" font-size="16" fill="#fff">① 你要不要「排除项 / 负面词」？</text>
+    <text x="78" y="150" font-size="11" fill="#fff" opacity=".88">要 → 参数面板式或专业创作台</text>
+    <text x="78" y="170" font-size="11" fill="#fff" opacity=".88">不要 → 对话式也能起步</text>
+    <rect x="430" y="100" width="340" height="96" rx="10" fill="#7a6a55"/>
+    <text x="448" y="128" font-size="16" fill="#fff">② 你要不要参考图 / 局部改？</text>
+    <text x="448" y="150" font-size="11" fill="#fff" opacity=".88">要 → 看是否支持参考图、蒙版重绘</text>
+    <text x="448" y="170" font-size="11" fill="#fff" opacity=".88">不要 → 先练文生图闭环</text>
+    <rect x="800" y="100" width="340" height="96" rx="10" fill="#5a6e5a"/>
+    <text x="818" y="128" font-size="16" fill="#fff">③ 你要不要批量与复用？</text>
+    <text x="818" y="150" font-size="11" fill="#fff" opacity=".88">要 → 参数可保存、可导出工作流</text>
+    <text x="818" y="170" font-size="11" fill="#fff" opacity=".88">不要 → 先用网页服务练手</text>
+    <rect x="60" y="240" width="340" height="110" rx="10" fill="#8f8f88"/>
+    <text x="78" y="268" font-size="16" fill="#fff">对话式出图</text>
+    <text x="78" y="290" font-size="11" fill="#fff" opacity=".88">一句话进、一张图出；最省事</text>
+    <text x="78" y="310" font-size="11" fill="#fff" opacity=".88">控制项少，适合第 2 阶段起步</text>
+    <text x="78" y="330" font-size="11" fill="#fff" opacity=".88">典型：对话助手里的生图入口</text>
+    <rect x="430" y="240" width="340" height="110" rx="10" fill="#8f8f88"/>
+    <text x="448" y="268" font-size="16" fill="#fff">参数面板式</text>
+    <text x="448" y="290" font-size="11" fill="#fff" opacity=".88">比例、种子、步数、负面词可见</text>
+    <text x="448" y="310" font-size="11" fill="#fff" opacity=".88">能把「改了哪一项」记录下来</text>
+    <text x="448" y="330" font-size="11" fill="#fff" opacity=".88">典型：带高级设置的网页生成器</text>
+    <rect x="800" y="240" width="340" height="110" rx="10" fill="#8f8f88"/>
+    <text x="818" y="268" font-size="16" fill="#fff">专业创作台</text>
+    <text x="818" y="290" font-size="11" fill="#fff" opacity=".88">工作流 / 图层 / 批量 / 局部重绘</text>
+    <text x="818" y="310" font-size="11" fill="#fff" opacity=".88">学习曲线更陡，适合第 4、6 阶段</text>
+    <text x="818" y="330" font-size="11" fill="#fff" opacity=".88">典型：节点式或管线式工具</text>
+    <text x="60" y="400" font-size="13" fill="#6b6258">判断标准只有一条：这个平台能不能让你「只改一个变量，再看结果」。不能，就换一个能记录的。</text>
+    <text x="60" y="462" font-size="11" fill="#6b6258">尘画自制示意图 · CC BY 4.0</text>
+  </g>
+</svg>

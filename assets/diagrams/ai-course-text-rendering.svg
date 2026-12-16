@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" role="img" aria-label="示意图：画面里的文字：让模型写对字">
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6258"/></marker></defs>
+  <rect width="1200" height="450" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="44" font-size="24">画面里的文字：让模型写对字</text>
+    <text x="60" y="70" font-size="14" fill="#6b6258">短、少、指定位置；失败就换模型或后期补字</text>
+    <rect x="60" y="100" width="340" height="140" rx="10" fill="#4f7186"/>
+    <text x="78" y="128" font-size="16" fill="#fff">① 写法</text>
+    <text x="78" y="150" font-size="11" fill="#fff" opacity=".88">用引号标出要出现的文字："OPEN"</text>
+    <text x="78" y="170" font-size="11" fill="#fff" opacity=".88">写明大小写、字体感觉、位置</text>
+    <text x="78" y="190" font-size="11" fill="#fff" opacity=".88">字数越短越稳：招牌 1–3 个词</text>
+    <rect x="430" y="100" width="340" height="140" rx="10" fill="#7a6a55"/>
+    <text x="448" y="128" font-size="16" fill="#fff">② 模型</text>
+    <text x="448" y="150" font-size="11" fill="#fff" opacity=".88">不同模型文字渲染能力差异大</text>
+    <text x="448" y="170" font-size="11" fill="#fff" opacity=".88">带字海报优先选文字强的模型/工具</text>
+    <text x="448" y="190" font-size="11" fill="#fff" opacity=".88">先用短词测试同一模型</text>
+    <rect x="800" y="100" width="340" height="140" rx="10" fill="#5a6e5a"/>
+    <text x="818" y="128" font-size="16" fill="#fff">③ 补救顺序</text>
+    <text x="818" y="150" font-size="11" fill="#fff" opacity=".88">缩短短语 → 重写位置</text>
+    <text x="818" y="170" font-size="11" fill="#fff" opacity=".88">换更擅长文字的模型</text>
+    <text x="818" y="190" font-size="11" fill="#fff" opacity=".88">仍不对 → 后期在设计软件补字</text>
+    <text x="60" y="290" font-size="13" fill="#6b6258">不要把整段话交给生图模型；超过 5–6 个字符的文本，失败率明显上升。</text>
+    <text x="60" y="432" font-size="11" fill="#6b6258">尘画自制示意图 · CC BY 4.0</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-label="示意图：负面提示词：先排除破坏画面的三类，再补本次失败项">
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6258"/></marker></defs>
+  <rect width="1200" height="440" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="44" font-size="24">负面提示词：先排除破坏画面的三类，再补本次失败项</text>
+    <text x="60" y="70" font-size="14" fill="#6b6258">不是越长越好；支持的模型才写，不支持就改写正向描述</text>
+    <rect x="60" y="100" width="340" height="130" rx="10" fill="#9a4f43"/>
+    <text x="78" y="128" font-size="16" fill="#fff">先排三类</text>
+    <text x="78" y="150" font-size="11" fill="#fff" opacity=".88">文字与水印：text, watermark</text>
+    <text x="78" y="170" font-size="11" fill="#fff" opacity=".88">人体与手：extra fingers, deformed hands</text>
+    <text x="78" y="190" font-size="11" fill="#fff" opacity=".88">塑料/过度锐化：plastic, oversharpened</text>
+    <rect x="430" y="100" width="340" height="130" rx="10" fill="#7a6a55"/>
+    <text x="448" y="128" font-size="16" fill="#fff">本次失败项</text>
+    <text x="448" y="150" font-size="11" fill="#fff" opacity=".88">按上一轮复盘结果补</text>
+    <text x="448" y="170" font-size="11" fill="#fff" opacity=".88">例：多出来的窗、重复的扣子</text>
+    <text x="448" y="190" font-size="11" fill="#fff" opacity=".88">只补这一轮真出现的</text>
+    <rect x="800" y="100" width="340" height="130" rx="10" fill="#5a6e5a"/>
+    <text x="818" y="128" font-size="16" fill="#fff">无效/慎用</text>
+    <text x="818" y="150" font-size="11" fill="#fff" opacity=".88">masterpiece、best quality 等空词</text>
+    <text x="818" y="170" font-size="11" fill="#fff" opacity=".88">与正向矛盾的词</text>
+    <text x="818" y="190" font-size="11" fill="#fff" opacity=".88">蒸馏/自然语言模型别硬套长负面</text>
+    <rect x="60" y="260" width="1080" height="70" rx="10" fill="#ffffff"/>
+    <text x="78" y="288" font-size="12" fill="#fff"></text>
+    <text x="80" y="302" font-size="13" fill="#2a2622">流程：正向写清楚 → 出图 → 只在负面里加「这一轮真出现的错误」→ 最多留 3–5 项，避免长期堆积。</text>
+    <text x="60" y="422" font-size="11" fill="#6b6258">尘画自制示意图 · CC BY 4.0</text>
+  </g>
+</svg>

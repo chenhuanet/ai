@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" role="img" aria-label="示意图：用摄影术语写提示词">
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6258"/></marker></defs>
+  <rect width="1200" height="450" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="44" font-size="24">用摄影术语写提示词</text>
+    <text x="60" y="70" font-size="14" fill="#6b6258">镜头焦段、景深、曝光：比「大师作品」更可控的光学词</text>
+    <rect x="60" y="100" width="250" height="120" rx="10" fill="#4f7186"/>
+    <text x="78" y="128" font-size="16" fill="#fff">广角（约 24–35mm）</text>
+    <text x="78" y="150" font-size="11" fill="#fff" opacity=".88">视野宽、近大远小</text>
+    <text x="78" y="170" font-size="11" fill="#fff" opacity=".88">适合空间/环境</text>
+    <text x="78" y="190" font-size="11" fill="#fff" opacity=".88">边缘易夸张变形</text>
+    <rect x="335" y="100" width="250" height="120" rx="10" fill="#7a6a55"/>
+    <text x="353" y="128" font-size="16" fill="#fff">标准（约 50mm）</text>
+    <text x="353" y="150" font-size="11" fill="#fff" opacity=".88">接近人眼观感</text>
+    <text x="353" y="170" font-size="11" fill="#fff" opacity=".88">自然、不抢戏</text>
+    <text x="353" y="190" font-size="11" fill="#fff" opacity=".88">适合中景与纪实</text>
+    <rect x="610" y="100" width="250" height="120" rx="10" fill="#5a6e5a"/>
+    <text x="628" y="128" font-size="16" fill="#fff">长焦（约 85–200mm）</text>
+    <text x="628" y="150" font-size="11" fill="#fff" opacity=".88">压缩空间、背景更近</text>
+    <text x="628" y="170" font-size="11" fill="#fff" opacity=".88">人像/细节特写</text>
+    <text x="628" y="190" font-size="11" fill="#fff" opacity=".88">浅景深易虚化</text>
+    <rect x="885" y="100" width="255" height="120" rx="10" fill="#8f8f88"/>
+    <text x="903" y="128" font-size="16" fill="#fff">景深与曝光</text>
+    <text x="903" y="150" font-size="11" fill="#fff" opacity=".88">浅景深：主体清、背景虚</text>
+    <text x="903" y="170" font-size="11" fill="#fff" opacity=".88">微距：近距离纹理</text>
+    <text x="903" y="190" font-size="11" fill="#fff" opacity=".88">长曝光：流水/光轨成雾状</text>
+    <rect x="60" y="250" width="1080" height="75" rx="10" fill="#ffffff"/>
+    <text x="78" y="278" font-size="12" fill="#fff"></text>
+    <text x="80" y="294" font-size="13" fill="#2a2622">写法：用「35mm 镜头、平视、中景、f/2.8 浅景深」替代「专业摄影」；参数写在句尾，别与风格词混成一团。</text>
+    <text x="60" y="432" font-size="11" fill="#6b6258">尘画自制示意图 · CC BY 4.0</text>
+  </g>
+</svg>

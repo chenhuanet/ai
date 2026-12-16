@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" aria-label="示意图：权重与语法：只在一个模型族里用对">
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6258"/></marker></defs>
+  <rect width="1200" height="470" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="44" font-size="24">权重与语法：只在一个模型族里用对</text>
+    <text x="60" y="70" font-size="14" fill="#6b6258">SD 系括号权重、Midjourney 参数、自然语言系：别把三套语法混在一起</text>
+    <rect x="60" y="100" width="340" height="170" rx="10" fill="#4f7186"/>
+    <text x="78" y="128" font-size="16" fill="#fff">SD / WebUI 系</text>
+    <text x="78" y="150" font-size="11" fill="#fff" opacity=".88">(word:1.3) 加强，[word] 减弱</text>
+    <text x="78" y="170" font-size="11" fill="#fff" opacity=".88">常用区间约 0.7–1.4</text>
+    <text x="78" y="190" font-size="11" fill="#fff" opacity=".88">>1.5 易过曝/结构崩</text>
+    <text x="78" y="210" font-size="11" fill="#fff" opacity=".88">语法只对支持方括号权重的界面生效</text>
+    <rect x="430" y="100" width="340" height="170" rx="10" fill="#7a6a55"/>
+    <text x="448" y="128" font-size="16" fill="#fff">Midjourney</text>
+    <text x="448" y="150" font-size="11" fill="#fff" opacity=".88">参数与提示词分离：--ar 3:2</text>
+    <text x="448" y="170" font-size="11" fill="#fff" opacity=".88">--stylize / --chaos / --no</text>
+    <text x="448" y="190" font-size="11" fill="#fff" opacity=".88">:: 分段权重（如 文字::2 背景::1）</text>
+    <text x="448" y="210" font-size="11" fill="#fff" opacity=".88">以官方文档为准确认当前参数</text>
+    <rect x="800" y="100" width="340" height="170" rx="10" fill="#5a6e5a"/>
+    <text x="818" y="128" font-size="16" fill="#fff">自然语言 / 闭源对话系</text>
+    <text x="818" y="150" font-size="11" fill="#fff" opacity=".88">句子写清即可，少用括号</text>
+    <text x="818" y="170" font-size="11" fill="#fff" opacity=".88">权重靠「位置 + 具体名词」</text>
+    <text x="818" y="190" font-size="11" fill="#fff" opacity=".88">文字渲染类模型别加旧权重语法</text>
+    <rect x="60" y="300" width="1080" height="66" rx="10" fill="#ffffff"/>
+    <text x="78" y="328" font-size="12" fill="#fff"></text>
+    <text x="80" y="340" font-size="13" fill="#2a2622">排查：加了权重没变化 → 先确认平台是否解析该语法；变化过头 → 降回 1.1–1.2 或改名词本身。</text>
+    <text x="60" y="452" font-size="11" fill="#6b6258">尘画自制示意图 · CC BY 4.0</text>
+  </g>
+</svg>

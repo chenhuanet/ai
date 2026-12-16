@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-label="示意图：风格词公式：媒介 + 时期 + 地域 + 画法">
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6258"/></marker></defs>
+  <rect width="1200" height="430" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="44" font-size="24">风格词公式：媒介 + 时期 + 地域 + 画法</text>
+    <text x="60" y="70" font-size="14" fill="#6b6258">「大师级 / 电影感 / 8K」是结果词；可执行的是组合式风格词</text>
+    <rect x="60" y="110" width="250" height="100" rx="10" fill="#4f7186"/>
+    <text x="78" y="138" font-size="16" fill="#fff">媒介</text>
+    <text x="78" y="160" font-size="11" fill="#fff" opacity=".88">油画 / 水彩 / 版画</text>
+    <text x="78" y="180" font-size="11" fill="#fff" opacity=".88">银盐照片 / 数字摄影</text>
+    <text x="334" y="170" font-size="28" fill="#6b6258">+</text>
+    <rect x="370" y="110" width="250" height="100" rx="10" fill="#7a6a55"/>
+    <text x="388" y="138" font-size="16" fill="#fff">时期</text>
+    <text x="388" y="160" font-size="11" fill="#fff" opacity=".88">文艺复兴 / 巴洛克</text>
+    <text x="388" y="180" font-size="11" fill="#fff" opacity=".88">1970 年代彩色纪实</text>
+    <text x="644" y="170" font-size="28" fill="#6b6258">+</text>
+    <rect x="680" y="110" width="250" height="100" rx="10" fill="#5a6e5a"/>
+    <text x="698" y="138" font-size="16" fill="#fff">地域</text>
+    <text x="698" y="160" font-size="11" fill="#fff" opacity=".88">威尼斯 / 江户</text>
+    <text x="698" y="180" font-size="11" fill="#fff" opacity=".88">中国宋代院体</text>
+    <text x="954" y="170" font-size="28" fill="#6b6258">+</text>
+    <rect x="990" y="110" width="150" height="100" rx="10" fill="#8f8f88"/>
+    <text x="1008" y="138" font-size="16" fill="#fff">画法</text>
+    <text x="1008" y="160" font-size="11" fill="#fff" opacity=".88">厚涂 / 湿画法</text>
+    <text x="1008" y="180" font-size="11" fill="#fff" opacity=".88">细密勾勒</text>
+    <rect x="60" y="250" width="1080" height="70" rx="10" fill="#ffffff"/>
+    <text x="78" y="278" font-size="12" fill="#fff"></text>
+    <text x="80" y="292" font-size="13" fill="#2a2622">✓ 例：江户时代浮世绘木版画，平涂色块与清晰墨线　　✗ 例：大师级、电影感、绝美、8K、trending on artstation</text>
+    <text x="60" y="360" font-size="12" fill="#6b6258">失效信号：换了风格词，画面只变了「更亮/更糊」；说明词没有指向具体媒介或画法。</text>
+    <text x="60" y="412" font-size="11" fill="#6b6258">尘画自制示意图 · CC BY 4.0</text>
+  </g>
+</svg>

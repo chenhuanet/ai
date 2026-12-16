@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" aria-label="示意图：读一张 AI 图：五处检查法">
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6258"/></marker></defs>
+  <rect width="1200" height="470" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="44" font-size="24">读一张 AI 图：五处检查法</text>
+    <text x="60" y="70" font-size="14" fill="#6b6258">先找错，再谈改；每次只记下「写了什么 → 出了什么 → 差在哪」</text>
+    <rect x="60" y="110" width="198" height="130" rx="10" fill="#4f7186"/>
+    <text x="78" y="138" font-size="16" fill="#fff">边缘</text>
+    <text x="78" y="160" font-size="10" fill="#fff" opacity=".88">物体轮廓是否融化、</text>
+    <text x="78" y="180" font-size="10" fill="#fff" opacity=".88">粘连、锯齿</text>
+    <text x="78" y="200" font-size="10" fill="#fff" opacity=".88"></text>
+    <rect x="278" y="110" width="198" height="130" rx="10" fill="#7a6a55"/>
+    <text x="296" y="138" font-size="16" fill="#fff">接触</text>
+    <text x="296" y="160" font-size="10" fill="#fff" opacity=".88">脚是否落地、手是否</text>
+    <text x="296" y="180" font-size="10" fill="#fff" opacity=".88">握住、物与桌面有没</text>
+    <text x="296" y="200" font-size="10" fill="#fff" opacity=".88">有缝</text>
+    <rect x="496" y="110" width="198" height="130" rx="10" fill="#5a6e5a"/>
+    <text x="514" y="138" font-size="16" fill="#fff">反射</text>
+    <text x="514" y="160" font-size="10" fill="#fff" opacity=".88">水面/镜面/金属反</text>
+    <text x="514" y="180" font-size="10" fill="#fff" opacity=".88">光方向是否与光源一</text>
+    <text x="514" y="200" font-size="10" fill="#fff" opacity=".88">致</text>
+    <rect x="714" y="110" width="198" height="130" rx="10" fill="#8f8f88"/>
+    <text x="732" y="138" font-size="16" fill="#fff">重复</text>
+    <text x="732" y="160" font-size="10" fill="#fff" opacity=".88">有没有多出来的人、</text>
+    <text x="732" y="180" font-size="10" fill="#fff" opacity=".88">手、窗、扣子</text>
+    <text x="732" y="200" font-size="10" fill="#fff" opacity=".88"></text>
+    <rect x="932" y="110" width="198" height="130" rx="10" fill="#9a4f43"/>
+    <text x="950" y="138" font-size="16" fill="#fff">文字</text>
+    <text x="950" y="160" font-size="10" fill="#fff" opacity=".88">有无乱码、多余字母</text>
+    <text x="950" y="180" font-size="10" fill="#fff" opacity=".88">、假 logo</text>
+    <text x="950" y="200" font-size="10" fill="#fff" opacity=".88"></text>
+    <rect x="60" y="280" width="520" height="120" rx="10" fill="#ffffff"/>
+    <text x="78" y="308" font-size="14" fill="#fff">复盘记录表（每轮一行）</text>
+    <text x="82" y="326" font-size="12" fill="#2a2622">轮次｜提示词改了什么 → 出了什么 → 哪一处不对 → 下一轮只改哪层</text>
+    <text x="82" y="350" font-size="12" fill="#6b6258">只写感受（「不好看」）不算记录；写成可核对的现象才算。</text>
+    <rect x="620" y="280" width="520" height="120" rx="10" fill="#ffffff"/>
+    <text x="638" y="308" font-size="14" fill="#fff">判定顺序</text>
+    <text x="642" y="326" font-size="12" fill="#2a2622">① 主体缺了吗？→ ② 结构/接触错了吗？→ ③ 光线方向对吗？</text>
+    <text x="642" y="350" font-size="12" fill="#2a2622">→ ④ 风格串味了吗？→ ⑤ 画面里有假字吗？</text>
+    <text x="60" y="452" font-size="11" fill="#6b6258">尘画自制示意图 · CC BY 4.0</text>
+  </g>
+</svg>

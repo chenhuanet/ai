@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" role="img" aria-label="示意图：提示词模板卡：把一次性写法变成可复用资产">
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6258"/></marker></defs>
+  <rect width="1200" height="450" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="44" font-size="24">提示词模板卡：把一次性写法变成可复用资产</text>
+    <text x="60" y="70" font-size="14" fill="#6b6258">四类卡 + 版本记录：下次只换卡里的变量</text>
+    <rect x="60" y="100" width="252" height="110" rx="10" fill="#4f7186"/>
+    <text x="78" y="128" font-size="16" fill="#fff">主体卡</text>
+    <text x="78" y="150" font-size="11" fill="#fff" opacity=".88">名词 + 数量 + 材质 + 动作</text>
+    <text x="78" y="238" font-size="11" fill="#6b6258">用 [方括号] 标出每次可替换的变量</text>
+    <rect x="332" y="100" width="252" height="110" rx="10" fill="#7a6a55"/>
+    <text x="350" y="128" font-size="16" fill="#fff">光线卡</text>
+    <text x="350" y="150" font-size="11" fill="#fff" opacity=".88">方向 + 软硬 + 色温</text>
+    <text x="350" y="238" font-size="11" fill="#6b6258">用 [方括号] 标出每次可替换的变量</text>
+    <rect x="604" y="100" width="252" height="110" rx="10" fill="#5a6e5a"/>
+    <text x="622" y="128" font-size="16" fill="#fff">风格卡</text>
+    <text x="622" y="150" font-size="11" fill="#fff" opacity=".88">媒介 + 时期 + 地域 + 画法</text>
+    <text x="622" y="238" font-size="11" fill="#6b6258">用 [方括号] 标出每次可替换的变量</text>
+    <rect x="876" y="100" width="252" height="110" rx="10" fill="#9a4f43"/>
+    <text x="894" y="128" font-size="16" fill="#fff">排除卡</text>
+    <text x="894" y="150" font-size="11" fill="#fff" opacity=".88">文字/水印 + 本轮失败项</text>
+    <text x="894" y="238" font-size="11" fill="#6b6258">用 [方括号] 标出每次可替换的变量</text>
+    <rect x="60" y="280" width="1080" height="70" rx="10" fill="#ffffff"/>
+    <text x="78" y="308" font-size="12" fill="#fff"></text>
+    <text x="80" y="322" font-size="13" fill="#2a2622">版本记录：v1 原文（日期）→ v2 只改光线 → 附本轮样图编号；回滚时能直接复制上一版。</text>
+    <text x="60" y="432" font-size="11" fill="#6b6258">尘画自制示意图 · CC BY 4.0</text>
+  </g>
+</svg>

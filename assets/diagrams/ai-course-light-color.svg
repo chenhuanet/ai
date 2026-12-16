@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-label="示意图：光线与色彩提示词">
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6258"/></marker></defs>
+  <rect width="1200" height="440" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="44" font-size="24">光线与色彩提示词</text>
+    <text x="60" y="70" font-size="14" fill="#6b6258">先写「光从哪来、多硬、什么色」，再写「颜色怎么对比」</text>
+    <rect x="60" y="100" width="198" height="110" rx="10" fill="#4f7186"/>
+    <text x="78" y="128" font-size="16" fill="#fff">顺光</text>
+    <text x="78" y="150" font-size="10" fill="#fff" opacity=".88">正面打亮、阴影少</text>
+    <text x="78" y="170" font-size="10" fill="#fff" opacity=".88">、细节平</text>
+    <rect x="278" y="100" width="198" height="110" rx="10" fill="#7a6a55"/>
+    <text x="296" y="128" font-size="16" fill="#fff">侧光</text>
+    <text x="296" y="150" font-size="10" fill="#fff" opacity=".88">立体感强、纹理明</text>
+    <text x="296" y="170" font-size="10" fill="#fff" opacity=".88">显</text>
+    <rect x="496" y="100" width="198" height="110" rx="10" fill="#5a6e5a"/>
+    <text x="514" y="128" font-size="16" fill="#fff">逆光 / 轮廓光</text>
+    <text x="514" y="150" font-size="10" fill="#fff" opacity=".88">主体压暗、边缘亮</text>
+    <text x="514" y="170" font-size="10" fill="#fff" opacity=".88">线</text>
+    <rect x="714" y="100" width="198" height="110" rx="10" fill="#8f8f88"/>
+    <text x="732" y="128" font-size="16" fill="#fff">硬光</text>
+    <text x="732" y="150" font-size="10" fill="#fff" opacity=".88">小光源、阴影边缘</text>
+    <text x="732" y="170" font-size="10" fill="#fff" opacity=".88">锐利</text>
+    <rect x="932" y="100" width="198" height="110" rx="10" fill="#9a4f43"/>
+    <text x="950" y="128" font-size="16" fill="#fff">柔光</text>
+    <text x="950" y="150" font-size="10" fill="#fff" opacity=".88">大光源/散射、过</text>
+    <text x="950" y="170" font-size="10" fill="#fff" opacity=".88">渡柔和</text>
+    <rect x="60" y="240" width="510" height="120" rx="10" fill="#ffffff"/>
+    <text x="78" y="268" font-size="14" fill="#fff">色温与对比</text>
+    <text x="82" y="286" font-size="12" fill="#2a2622">冷色（蓝灰、青）↔ 暖色（橙黄、琥珀）：写「冷水面 + 暖天空」比写「电影感」可核对</text>
+    <text x="82" y="310" font-size="12" fill="#2a2622">时间光线词：清晨薄雾、正午顶光、黄昏低角度金光、夜晚霓虹/烛光</text>
+    <rect x="610" y="240" width="530" height="120" rx="10" fill="#ffffff"/>
+    <text x="628" y="268" font-size="14" fill="#fff">写法模板</text>
+    <text x="632" y="286" font-size="12" fill="#2a2622">[光源] + [方向] + [软硬] + [色温] + [明暗对比/阴影]</text>
+    <text x="632" y="310" font-size="12" fill="#6b6258">例：右侧高窗斜射柔光，暖色，长而淡的阴影</text>
+    <text x="60" y="422" font-size="11" fill="#6b6258">尘画自制示意图 · CC BY 4.0</text>
+  </g>
+</svg>
