@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="示意图：六种常见 AI 画图能力">
+  <rect width="1200" height="400" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="46" font-size="24">六种常见的 AI 画图能力</text>
+    <text x="60" y="72" font-size="14" fill="#6b6258">从「写一句」到「改一处」，绝大多数用途都落在这六类里</text>
+
+    <!-- row 1 -->
+    <rect x="60" y="100" width="350" height="118" rx="10" fill="#4f7186"/>
+    <text x="235" y="140" font-size="18" text-anchor="middle" fill="#fff">文生图</text>
+    <text x="235" y="166" font-size="12" text-anchor="middle" fill="#fff" opacity=".9">一段文字描述 → 一张新图</text>
+    <text x="235" y="188" font-size="11" text-anchor="middle" fill="#fff" opacity=".8">Text-to-Image · 最基础的用法</text>
+
+    <rect x="425" y="100" width="350" height="118" rx="10" fill="#8f8f88"/>
+    <text x="600" y="140" font-size="18" text-anchor="middle" fill="#fff">图生图</text>
+    <text x="600" y="166" font-size="12" text-anchor="middle" fill="#fff" opacity=".9">参考图 + 文字 → 改内容、改风格</text>
+    <text x="600" y="188" font-size="11" text-anchor="middle" fill="#fff" opacity=".8">Image-to-Image · 保留大致结构</text>
+
+    <rect x="790" y="100" width="350" height="118" rx="10" fill="#7a6a55"/>
+    <text x="965" y="140" font-size="18" text-anchor="middle" fill="#fff">局部重绘</text>
+    <text x="965" y="166" font-size="12" text-anchor="middle" fill="#fff" opacity=".9">只改动画面里的指定区域</text>
+    <text x="965" y="188" font-size="11" text-anchor="middle" fill="#fff" opacity=".8">Inpainting · 其余保持不变</text>
+
+    <!-- row 2 -->
+    <rect x="60" y="234" width="350" height="118" rx="10" fill="#8f8f88"/>
+    <text x="235" y="274" font-size="18" text-anchor="middle" fill="#fff">扩图</text>
+    <text x="235" y="300" font-size="12" text-anchor="middle" fill="#fff" opacity=".9">把画面往四周补大</text>
+    <text x="235" y="322" font-size="11" text-anchor="middle" fill="#fff" opacity=".8">Outpainting · 补出的部分要接得上</text>
+
+    <rect x="425" y="234" width="350" height="118" rx="10" fill="#7a6a55"/>
+    <text x="600" y="274" font-size="18" text-anchor="middle" fill="#fff">放大</text>
+    <text x="600" y="300" font-size="12" text-anchor="middle" fill="#fff" opacity=".9">小图 → 更清晰、更大</text>
+    <text x="600" y="322" font-size="11" text-anchor="middle" fill="#fff" opacity=".8">Upscaling · 定稿前提升分辨率</text>
+
+    <rect x="790" y="234" width="350" height="118" rx="10" fill="#4f7186"/>
+    <text x="965" y="274" font-size="18" text-anchor="middle" fill="#fff">风格迁移</text>
+    <text x="965" y="300" font-size="12" text-anchor="middle" fill="#fff" opacity=".9">把一张图的「画法」搬到另一张图上</text>
+    <text x="965" y="322" font-size="11" text-anchor="middle" fill="#fff" opacity=".8">Style Transfer · 换画法，不换内容</text>
+
+    <text x="60" y="382" font-size="11" fill="#6b6258">尘画自制示意图 · CC BY 4.0</text>
+  </g>
+</svg>

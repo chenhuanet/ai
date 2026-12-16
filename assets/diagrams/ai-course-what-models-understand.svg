@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="示意图：提示词影响画面的条件注入">
+  <rect width="1200" height="400" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="44" font-size="24">提示词是怎么影响画面的：条件注入</text>
+    <text x="60" y="70" font-size="14" fill="#6b6258">模型并不「读懂」整句话，而是把词切成 token → 向量 → 每一步去噪都被它牵引</text>
+
+    <rect x="60" y="110" width="250" height="70" rx="8" fill="#4f7186"/>
+    <text x="185" y="140" font-size="15" text-anchor="middle" fill="#fff">提示词</text>
+    <text x="185" y="161" font-size="11" text-anchor="middle" fill="#fff" opacity=".85">a red fox in the snow</text>
+
+    <line x1="310" y1="145" x2="370" y2="145" stroke="#3d372f" stroke-width="1.6" marker-end="url(#arr2)"/>
+    <defs>
+      <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <path d="M0,0 L10,5 L0,10 z" fill="#3d372f"/>
+      </marker>
+    </defs>
+
+    <rect x="370" y="110" width="250" height="70" rx="8" fill="#8f8f88"/>
+    <text x="495" y="138" font-size="15" text-anchor="middle" fill="#fff">分词 → 向量</text>
+    <text x="495" y="158" font-size="11" text-anchor="middle" fill="#fff" opacity=".85">tokens → 文本编码器</text>
+    <text x="495" y="173" font-size="10" text-anchor="middle" fill="#fff" opacity=".75">不同词落在不同向量上</text>
+
+    <line x1="620" y1="145" x2="680" y2="145" stroke="#3d372f" stroke-width="1.6" marker-end="url(#arr2)"/>
+
+    <rect x="680" y="110" width="250" height="70" rx="8" fill="#7a6a55"/>
+    <text x="805" y="138" font-size="15" text-anchor="middle" fill="#fff">条件注入</text>
+    <text x="805" y="158" font-size="11" text-anchor="middle" fill="#fff" opacity=".85">Conditioning</text>
+    <text x="805" y="173" font-size="10" text-anchor="middle" fill="#fff" opacity=".78">每一层去噪都参考它</text>
+
+    <line x1="930" y1="145" x2="990" y2="145" stroke="#3d372f" stroke-width="1.6" marker-end="url(#arr2)"/>
+    <rect x="990" y="110" width="150" height="70" rx="8" fill="#4f7186"/>
+    <text x="1065" y="140" font-size="15" text-anchor="middle" fill="#fff">去噪</text>
+    <text x="1065" y="161" font-size="11" text-anchor="middle" fill="#fff" opacity=".85">逐步成形</text>
+
+    <!-- lower row: knobs -->
+    <rect x="60" y="226" width="520" height="110" rx="10" fill="#e7e1d5" stroke="#3d372f" stroke-width="1.2"/>
+    <text x="84" y="262" font-size="15">引导强度（CFG / Guidance）</text>
+    <text x="84" y="288" font-size="12" fill="#6b6258">调低：更自由、更贴文本以外的「发挥」；调高：更贴提示词，但容易过饱和、失真。</text>
+    <text x="84" y="312" font-size="12" fill="#6b6258">它拧的是「听提示词的话」的程度，不是「画得好不好」。</text>
+
+    <rect x="610" y="226" width="530" height="110" rx="10" fill="#e7e1d5" stroke="#3d372f" stroke-width="1.2"/>
+    <text x="634" y="262" font-size="15">负面提示词（Negative）</text>
+    <text x="634" y="288" font-size="12" fill="#6b6258">告诉模型「不要什么」：写成它容易画错的东西，比写「不要模糊」更有效。</text>
+    <text x="634" y="312" font-size="12" fill="#6b6258">有的模型自带，有的模型几乎无效——时有时无，要先验证。</text>
+
+    <text x="60" y="378" font-size="11" fill="#6b6258">尘画自制示意图 · CC BY 4.0</text>
+  </g>
+</svg>

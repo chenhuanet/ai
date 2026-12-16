@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="示意图：扩散模型生成流程">
+  <rect width="1200" height="420" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="44" font-size="24">一张图是怎么生成的：扩散去噪流程</text>
+    <text x="60" y="70" font-size="14" fill="#6b6258">提示词经文本编码器变成「条件」，引导模型从随机噪声里一步步去噪，最后解码成图</text>
+
+    <!-- text path -->
+    <rect x="60" y="104" width="200" height="64" rx="8" fill="#4f7186"/>
+    <text x="160" y="132" font-size="15" text-anchor="middle" fill="#fff">文字提示</text>
+    <text x="160" y="152" font-size="11" text-anchor="middle" fill="#fff" opacity=".85">Prompt</text>
+
+    <rect x="310" y="104" width="220" height="64" rx="8" fill="#8f8f88"/>
+    <text x="420" y="132" font-size="15" text-anchor="middle" fill="#fff">文本编码器</text>
+    <text x="420" y="152" font-size="11" text-anchor="middle" fill="#fff" opacity=".85">Text Encoder → 条件向量</text>
+
+    <line x1="260" y1="136" x2="310" y2="136" stroke="#3d372f" stroke-width="1.6" marker-end="url(#arr)"/>
+    <defs>
+      <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <path d="M0,0 L10,5 L0,10 z" fill="#3d372f"/>
+      </marker>
+    </defs>
+
+    <!-- diffusion chain -->
+    <rect x="60" y="210" width="180" height="90" rx="8" fill="#e7e1d5" stroke="#3d372f" stroke-width="1.2"/>
+    <text x="150" y="246" font-size="15" text-anchor="middle">随机噪声</text>
+    <text x="150" y="268" font-size="11" text-anchor="middle" fill="#6b6258">纯噪声图</text>
+    <text x="150" y="286" font-size="10" text-anchor="middle" fill="#6b6258">潜空间 · z_T</text>
+
+    <rect x="290" y="210" width="300" height="90" rx="8" fill="#4f7186"/>
+    <text x="440" y="240" font-size="15" text-anchor="middle" fill="#fff">去噪模型 · U-Net / DiT</text>
+    <text x="440" y="262" font-size="12" text-anchor="middle" fill="#fff" opacity=".9">每一步看一眼「条件」，猜一点噪声并去掉</text>
+    <text x="440" y="282" font-size="10" text-anchor="middle" fill="#fff" opacity=".8">重复 10–50 步，画面逐渐显形</text>
+
+    <rect x="640" y="210" width="180" height="90" rx="8" fill="#8f8f88"/>
+    <text x="730" y="246" font-size="15" text-anchor="middle" fill="#fff">潜空间结果</text>
+    <text x="730" y="268" font-size="11" text-anchor="middle" fill="#fff" opacity=".9">压缩表示的「半成品」</text>
+    <text x="730" y="286" font-size="10" text-anchor="middle" fill="#fff" opacity=".8">Latent z_0</text>
+
+    <rect x="870" y="210" width="220" height="90" rx="8" fill="#7a6a55"/>
+    <text x="980" y="246" font-size="15" text-anchor="middle" fill="#fff">VAE 解码</text>
+    <text x="980" y="268" font-size="11" text-anchor="middle" fill="#fff" opacity=".9">把潜空间还原成像素</text>
+    <text x="980" y="286" font-size="10" text-anchor="middle" fill="#fff" opacity=".8">→ 最终图像</text>
+
+    <line x1="240" y1="255" x2="290" y2="255" stroke="#3d372f" stroke-width="1.6" marker-end="url(#arr)"/>
+    <line x1="590" y1="255" x2="640" y2="255" stroke="#3d372f" stroke-width="1.6" marker-end="url(#arr)"/>
+    <line x1="820" y1="255" x2="870" y2="255" stroke="#3d372f" stroke-width="1.6" marker-end="url(#arr)"/>
+    <path d="M440 210 L440 170 L420 170" fill="none" stroke="#3d372f" stroke-width="1.6" marker-end="url(#arr)"/>
+    <text x="445" y="192" font-size="11" fill="#6b6258">条件注入</text>
+
+    <text x="60" y="352" font-size="12" fill="#6b6258">一句话记住：它不是「从库里找图」，而是从噪声开始「一步步显影」。</text>
+    <text x="60" y="396" font-size="11" fill="#6b6258">尘画自制示意图 · CC BY 4.0</text>
+  </g>
+</svg>
