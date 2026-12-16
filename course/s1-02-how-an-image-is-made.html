@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0c0b">
+<title>一张图是怎么生成的：扩散、去噪与潜空间 · AI 画图</title>
+<meta name="description" content="用「从噪声里显影」一条主线，讲清扩散模型、去噪、潜空间与文本编码器各自在干什么。">
+<link rel="canonical" href="https://ai.chenhua.net/course/s1-02-how-an-image-is-made.html">
+<link rel="alternate" hreflang="zh-CN" href="https://ai.chenhua.net/course/s1-02-how-an-image-is-made.html">
+<link rel="alternate" hreflang="en" href="https://ai.chenhua.net/en/course/s1-02-how-an-image-is-made.html">
+<link rel="alternate" hreflang="x-default" href="https://ai.chenhua.net/course/s1-02-how-an-image-is-made.html">
+<link rel="icon" type="image/svg+xml" href="/assets/leaf/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="一张图是怎么生成的：扩散、去噪与潜空间 · AI 画图">
+<meta property="og:description" content="用「从噪声里显影」一条主线，讲清扩散模型、去噪、潜空间与文本编码器各自在干什么。">
+<meta property="og:url" content="https://ai.chenhua.net/course/s1-02-how-an-image-is-made.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="/assets/diagrams/ai-course-how-an-image-is-made.svg">
+<meta name="twitter:image" content="/assets/diagrams/ai-course-how-an-image-is-made.svg">
+<link rel="preconnect" href="https://19century.chenhua.net">
+<link rel="preconnect" href="https://20century.chenhua.net">
+<link rel="preconnect" href="https://21century.chenhua.net">
+<link rel="preconnect" href="https://pre19century.chenhua.net">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var t=localStorage.getItem("chenhua-theme")||"";if(t!=="light"&&t!=="dark"){var m=document.cookie.match(/(?:^|; )chenhua-theme=([^;]*)/);t=m?decodeURIComponent(m[1]):""}if(t!=="light"&&t!=="dark")t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/app.css?v=20261203i">
+<link rel="stylesheet" href="/assets/static.css?v=20261203i">
+<link rel="stylesheet" href="/assets/ui.css?v=20261203i">
+</head>
+<body class="static-body" data-site="ai" data-lang="zh">
+<a class="skip" href="#main">跳到主内容</a>
+<div class="s-shell">
+<header class="appbar s-appbar">
+<a class="brand" href="https://ai.chenhua.net/" aria-label="AI 画图"><img class="leaf-mark brand-mark" src="/assets/leaf/joy.svg" width="30" height="30" alt="" aria-hidden="true" decoding="async"><span class="wm"><span class="wm-lite">出</span><span class="wm-strong">尘</span><span class="wm-lite">入</span><span class="wm-strong">画</span></span><span class="wm-en">Frame &amp; Grain</span><span class="sub">生成、方法与声明</span></a>
+<nav class="desknav" aria-label="站内导航"><a href="https://chenhua.net/">主站</a><a href="https://ai.chenhua.net/" class="on" aria-current="page">AI 画图</a><a href="https://painting.chenhua.net/">学画画</a><a href="https://paint.chenhua.net/">绘画史</a><a href="https://photography.chenhua.net/">学拍照</a><a href="https://photo.chenhua.net/">摄影史</a><a href="https://chenhua.net/images/">图片库</a></nav>
+<div class="right">
+<a class="langbtn" href="/en/course/s1-02-how-an-image-is-made.html" data-lang-link aria-label="切换到英文" title="切换到英文"><span class="langbtn-txt">EN</span></a>
+<button class="iconbtn themebtn" type="button" data-themebtn aria-label="切换明暗" title="切换明暗"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button>
+</div>
+</header>
+<main class="s-main k-article lesson-page"><div class="s-kicker">课程 · 认识 AI 画图</div><h1 class="s-title">一张图是怎么生成的：扩散、去噪与潜空间</h1><p class="k-dek">用「从噪声里显影」一条主线，讲清扩散模型、去噪、潜空间与文本编码器各自在干什么。</p><figure class="k-figure kb-hero"><img src="/assets/diagrams/ai-course-how-an-image-is-made.svg" alt="扩散模型生成流程示意图" loading="lazy" decoding="async"><figcaption>扩散模型生成流程示意图 · 尘画自制示意图</figcaption></figure><div class="course-goals"><h2>本课目标</h2><ul><li>用「去噪显影」讲清扩散模型生成一张图的基本过程</li><li>说清潜空间为什么省算力，以及 VAE 负责什么</li><li>说清文本编码器负责什么，提示词是怎么被模型「听懂」的</li></ul></div><div class="k-body"><h2>本课目标</h2><p>学完这一课，你能用「从噪声里把图显影出来」这条主线，把扩散模型、去噪、潜空间、VAE、文本编码器串成一张流程图，而不是背五个孤立名词。</p><h2>先修与准备</h2><p>先修第 1-1 课（能力版图）。不需要数学基础；这一课只用类比和示意图。</p><h2>核心讲解</h2><p>扩散模型的思路可以一句话概括：<strong>训练时把一张真图一步步加噪声，直到变成纯噪声；生成时反过来，从纯噪声一步步去噪，把图「显影」出来。</strong></p><p>生成时的流程是四个角色接力：</p><p>1. <strong>文本编码器</strong>：把你写的提示词编码成一串「模型能懂的向量」，这是提示词影响画面的入口。 2. <strong>去噪网络</strong>（模型主干）：从一张纯噪声开始，每一步预测「这团噪声里哪些是信号」，减掉一点噪声，再进入下一步。步数就是迭代的次数。 3. <strong>引导</strong>（CFG，第 4 阶段细讲）：每一步都问「去噪结果离提示词更近了还是更远」，按引导强度调整方向。 4. <strong>VAE 解码</strong>：最后把模型在「潜空间」里算出的结果解码成一张人眼能看的像素图。</p><p><strong>潜空间</strong>为什么重要：直接在像素上做扩散，计算量太大。模型先把图压缩到一个更小的「潜空间」里做去噪，最后再由 VAE 解回像素。这就是「潜在扩散」里「潜在」二字的含义，也是本地部署时显存需求的关键变量。</p><p><strong>文本编码器</strong>决定了提示词的「理解上限」：它对中文、英文、专业术语的理解能力不同，所以同一句中文提示词在不同模型上效果会差很多（这解释了很多「为什么我的提示词没反应」）。</p><h2>上手步骤 / 示例</h2><p>把这条主线记成一句顺口溜：<strong>「编码 → 去噪 → 引导 → 解码」</strong>。以后遇到任何参数（步数、CFG、采样器、VAE、分辨率），都能问一句：它作用在流程的哪一环？——这是后续所有参数课的地基。</p><h2>常见错误与判断</h2><p>最常见的错误是把「模型」当成一个整体黑箱，遇到坏图就归咎「模型不行」。正确做法是定位环节：提示词没反应，多半是文本编码器或提示词写法问题；画面糊、结构怪，多半是去噪步数/采样器/CFG 问题；颜色怪、细节塑料，多半是 VAE 或引导过强问题。</p><h2>练习任务</h2><p>用「噪声→逐步去噪→显影成图」写一段不超过 80 字的口语解释，讲给一个完全没学过的人听，并标出你用了哪三个关键角色。</p><h2>自检与小结</h2><ul><li>能不看资料说出扩散模型生成图的三个关键角色：文本编码器、去噪网络、VAE 解码。</li><li>能解释「潜空间」解决了什么问题（算力/速度）。</li><li>能解释为什么同一段提示词换个模型会出不同的图。</li></ul><h2>来源</h2><ul><li>去噪与扩散过程：Ho 等人的去噪扩散概率模型工作（DDPM 一脉）；潜空间扩散：Rombach 等人的潜在扩散模型工作；文本编码器：CLIP 类文本-图像对齐模型。</li></ul></div><div class="course-practice"><h2>练习任务</h2><ul><li>用「噪声→逐步去噪→显影成图」写一段不超过 80 字的口语解释，讲给一个完全没学过的人听。</li></ul></div><div class="course-check"><h2>自检清单</h2><ul><li>能不看资料说出扩散模型生成图的三个关键角色：文本编码器、去噪网络、VAE 解码</li><li>能解释「潜空间」解决了什么问题（算力/速度）</li><li>能解释为什么同一段提示词换个模型会出不同的图</li></ul></div><p class="s-note"><a href="/course/">返回课程</a></p><div class="course-nav"><a class="course-nav" href="/course/s1-01-what-is-ai-image.html">← 什么是 AI 画图：能力版图与常见用途</a><a class="course-nav" href="/course/s1-03-what-models-understand.html">模型听得懂什么：提示词、条件、引导与负面词 →</a></div></main><footer class="site-foot">
+<div class="sf-left">© 2026 尘画 · <a href="https://chenhua.net">chenhua.net</a></div>
+<nav class="sf-nav" aria-label="站内导航"><a href="https://chenhua.net/">主站</a><a href="https://ai.chenhua.net/" class="on" aria-current="page">AI 画图</a><a href="https://painting.chenhua.net/">学画画</a><a href="https://paint.chenhua.net/">绘画史</a><a href="https://photography.chenhua.net/">学拍照</a><a href="https://photo.chenhua.net/">摄影史</a><a href="https://chenhua.net/images/">图片库</a></nav>
+<div class="sf-right"><a href="/legal/">免责条款</a></div>
+</footer>
+<nav class="tabbar site-tabbar" aria-label="移动导航"><a href="https://chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg></span><span class="tab-label">主站</span></a><a href="https://ai.chenhua.net/" class="tab on" aria-current="page"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6L12 3Z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg></span><span class="tab-label">AI 画图</span></a><a href="https://painting.chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m14 4 6 6-8.8 8.8a3 3 0 0 1-4.2 0l-1.8-1.8a3 3 0 0 1 0-4.2L14 4Z"/><path d="m5 19 3-3"/></svg></span><span class="tab-label">学画画</span></a><a href="https://paint.chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.4"/><path d="m21 15-4.5-4.5L7 20"/></svg></span><span class="tab-label">绘画史</span></a><a href="https://photography.chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.4 3.7 3.5 6.1M3.7 8.4l6.1 3.5M3.7 15.6l6.1-3.5M8.4 20.3l3.5-6.1M15.6 20.3l-3.5-6.1M20.3 15.6l-6.1-3.5M20.3 8.4l-6.1 3.5M15.6 3.7l-3.5 6.1"/></svg></span><span class="tab-label">学拍照</span></a><a href="https://photo.chenhua.net/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l1.5-2h7L17 7h3v12H4z"/><circle cx="12" cy="13" r="3.4"/></svg></span><span class="tab-label">摄影史</span></a><a href="https://chenhua.net/images/" class="tab"><span class="tab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.4"/><path d="m21 15-5-5L5 21"/></svg></span><span class="tab-label">图片库</span></a></nav>
+</div>
+<script src="/assets/site.js?v=20261203i"></script>
+</body></html>
