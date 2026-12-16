@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">过拟合与欠拟合：像与不像之间</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">过拟合把训练图背下来，换动作就崩；欠拟合学不到特征，怎么调都像路人。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">过拟合信号</text><text x="62" y="174" font-size="15" fill="#6f665c">只能复现原图</text><text x="62" y="198" font-size="15" fill="#6f665c">换姿势或场景就坏</text><text x="62" y="222" font-size="15" fill="#6f665c">轮廓过硬、背景粘连</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">欠拟合信号</text><text x="362" y="174" font-size="15" fill="#6f665c">角色特征记不住</text><text x="362" y="198" font-size="15" fill="#6f665c">权重加了也没变化</text><text x="362" y="222" font-size="15" fill="#6f665c">画面和底模差不多</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">怎么修</text><text x="662" y="174" font-size="15" fill="#6f665c">减步数或降学习率</text><text x="662" y="198" font-size="15" fill="#6f665c">增加数据多样性</text><text x="662" y="222" font-size="15" fill="#6f665c">调整打标与权重</text>
+</svg>

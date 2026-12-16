@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">结业作品：一条能交出去的完整流程</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">选真实主题，跑完整流程并写下可复现说明、复盘与下一步计划。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">作品要求</text><text x="62" y="174" font-size="15" fill="#6f665c">3–5 张系列成图</text><text x="62" y="198" font-size="15" fill="#6f665c">中英提示词文档</text><text x="62" y="222" font-size="15" fill="#6f665c">参数与工作流留档</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">过程要求</text><text x="362" y="174" font-size="15" fill="#6f665c">至少一次迭代</text><text x="362" y="198" font-size="15" fill="#6f665c">至少一次局部修</text><text x="362" y="222" font-size="15" fill="#6f665c">完整参数日志</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">交付与复盘</text><text x="662" y="174" font-size="15" fill="#6f665c">写复现说明</text><text x="662" y="198" font-size="15" fill="#6f665c">做合规检查</text><text x="662" y="222" font-size="15" fill="#6f665c">列出弱项与下一步</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">显存预算：先算账，再选硬件</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">模型权重 + 激活 + 提示词编码 + 批次，每一项都会吃掉显存。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">主要占用</text><text x="62" y="174" font-size="15" fill="#6f665c">权重精度决定大头</text><text x="62" y="198" font-size="15" fill="#6f665c">分辨率与批量翻倍涨</text><text x="62" y="222" font-size="15" fill="#6f665c">放大与细化另算</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">常见取舍</text><text x="362" y="174" font-size="15" fill="#6f665c">降精度/量化换下限</text><text x="362" y="198" font-size="15" fill="#6f665c">小批量先出构图</text><text x="362" y="222" font-size="15" fill="#6f665c">云端补峰值需求</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">判断原则</text><text x="662" y="174" font-size="15" fill="#6f665c">够用比最高配重要</text><text x="662" y="198" font-size="15" fill="#6f665c">能复现比跑得快重要</text><text x="662" y="222" font-size="15" fill="#6f665c">预留系统与显存余量</text>
+</svg>

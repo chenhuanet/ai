@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2a2622"/></marker></defs>
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">局部重绘与扩图：只改需要改的地方</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">蒙版决定改哪里，上下文决定像不像，扩图要留重叠区并控制接缝。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">局部重绘 Inpaint</text><text x="62" y="174" font-size="15" fill="#6f665c">只涂要改的区域</text><text x="62" y="198" font-size="15" fill="#6f665c">重绘幅度 0.4–0.7</text><text x="62" y="222" font-size="15" fill="#6f665c">脸与手可配合修复模型</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">扩图 Outpaint</text><text x="362" y="174" font-size="15" fill="#6f665c">在画布外继续生成</text><text x="362" y="198" font-size="15" fill="#6f665c">预留 10–20% 重叠</text><text x="362" y="222" font-size="15" fill="#6f665c">提示词描述新增内容</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">接缝检查</text><text x="662" y="174" font-size="15" fill="#6f665c">蒙版边缘是否羽化</text><text x="662" y="198" font-size="15" fill="#6f665c">光线与透视是否连续</text><text x="662" y="222" font-size="15" fill="#6f665c">不满意就缩小范围再绘</text>
+<line x1="320" y1="225" x2="335" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="620" y1="225" x2="635" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

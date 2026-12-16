@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">接缝修复：蒙版、羽化与重叠区</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">接缝明显多因范围过大、上下文不足或幅度过高；缩小范围重绘比扩大蒙版更有效。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">先检查</text><text x="62" y="174" font-size="15" fill="#6f665c">蒙版边缘是否羽化</text><text x="62" y="198" font-size="15" fill="#6f665c">上下文够不够</text><text x="62" y="222" font-size="15" fill="#6f665c">光影方向</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">调整</text><text x="362" y="174" font-size="15" fill="#6f665c">缩小蒙版重绘</text><text x="362" y="198" font-size="15" fill="#6f665c">幅度降 0.1–0.15</text><text x="362" y="222" font-size="15" fill="#6f665c">略扩重叠区</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">仍不行</text><text x="662" y="174" font-size="15" fill="#6f665c">接缝处再局部修</text><text x="662" y="198" font-size="15" fill="#6f665c">光源词写一致</text><text x="662" y="222" font-size="15" fill="#6f665c">回退到更早的底图</text>
+</svg>

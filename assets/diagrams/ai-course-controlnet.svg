@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2a2622"/></marker></defs>
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">ControlNet：用结构条件控制画面</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">姿态、深度、边缘、线稿各管一种结构；控制权重与起止步决定松紧。</text>
+<rect x="40" y="110" width="220" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">姿态 OpenPose</text><text x="62" y="174" font-size="15" fill="#6f665c">骨架 → 人物姿势</text><text x="62" y="198" font-size="15" fill="#6f665c">权重 0.6–1.0</text><text x="62" y="222" font-size="15" fill="#6f665c">过高会僵直</text>
+<rect x="275" y="110" width="220" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="275" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="297" y="146" font-size="19" font-weight="700" fill="#2a2622">深度 Depth</text><text x="297" y="174" font-size="15" fill="#6f665c">深度图 → 空间层次</text><text x="297" y="198" font-size="15" fill="#6f665c">适合场景与构图</text><text x="297" y="222" font-size="15" fill="#6f665c">保留前后关系</text>
+<rect x="510" y="110" width="220" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="510" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="532" y="146" font-size="19" font-weight="700" fill="#2a2622">边缘 / 线稿</text><text x="532" y="174" font-size="15" fill="#6f665c">Canny、Lineart</text><text x="532" y="198" font-size="15" fill="#6f665c">保留轮廓与版式</text><text x="532" y="222" font-size="15" fill="#6f665c">适合重绘与转风格</text>
+<rect x="745" y="110" width="175" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="745" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="767" y="146" font-size="19" font-weight="700" fill="#2a2622">起止步</text><text x="767" y="174" font-size="15" fill="#6f665c">起始越晚越松</text><text x="767" y="198" font-size="15" fill="#6f665c">结束越早越自由</text><text x="767" y="222" font-size="15" fill="#6f665c">常从 0.0–1.0 调</text>
+<line x1="260" y1="225" x2="270" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="495" y1="225" x2="505" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="730" y1="225" x2="740" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

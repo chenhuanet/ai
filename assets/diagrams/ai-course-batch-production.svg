@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">批量生产：模板、队列与抽检</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">把系列任务拆成模板 + 变量表，批量生成后按比例抽检并重跑不合格项。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">模板</text><text x="62" y="174" font-size="15" fill="#6f665c">固定风格段落</text><text x="62" y="198" font-size="15" fill="#6f665c">固定尺寸比例</text><text x="62" y="222" font-size="15" fill="#6f665c">固定保存规则</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">变量表</text><text x="362" y="174" font-size="15" fill="#6f665c">每行一个主题</text><text x="362" y="198" font-size="15" fill="#6f665c">种子与场景变化</text><text x="362" y="222" font-size="15" fill="#6f665c">输出命名可读</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">质控</text><text x="662" y="174" font-size="15" fill="#6f665c">自动检查尺寸</text><text x="662" y="198" font-size="15" fill="#6f665c">人工抽检内容</text><text x="662" y="222" font-size="15" fill="#6f665c">返工单记录</text>
+</svg>

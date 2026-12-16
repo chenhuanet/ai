@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">成图评估：五项画面检查与三问合规</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">拿到图先看主体与结构，再看光影质感，最后查文字与细节；发布前做三问合规。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">画面五项</text><text x="62" y="174" font-size="15" fill="#6f665c">边缘是否干净</text><text x="62" y="198" font-size="15" fill="#6f665c">接触与反射合理</text><text x="62" y="222" font-size="15" fill="#6f665c">无重复无乱码</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">表达三问</text><text x="362" y="174" font-size="15" fill="#6f665c">是否传达主题</text><text x="362" y="198" font-size="15" fill="#6f665c">是否像真实照片</text><text x="362" y="222" font-size="15" fill="#6f665c">文字是否可读</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">合规三问</text><text x="662" y="174" font-size="15" fill="#6f665c">许可与素材</text><text x="662" y="198" font-size="15" fill="#6f665c">肖像与商标</text><text x="662" y="222" font-size="15" fill="#6f665c">是否需要披露</text>
+</svg>

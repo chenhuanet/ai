@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2a2622"/></marker></defs>
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">IP-Adapter 与参考图：用图片代替描述</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">参考图注入身份或风格；强度太低无效，太高会复制原图。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">内容参考</text><text x="62" y="174" font-size="15" fill="#6f665c">锁定人物长相/服装</text><text x="62" y="198" font-size="15" fill="#6f665c">配合种子与构图</text><text x="62" y="222" font-size="15" fill="#6f665c">强度 0.4–0.7 起调</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">风格参考</text><text x="362" y="174" font-size="15" fill="#6f665c">锁定笔触、配色</text><text x="362" y="198" font-size="15" fill="#6f665c">不照搬构图</text><text x="362" y="222" font-size="15" fill="#6f665c">与风格词互补</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">强度取舍</text><text x="662" y="174" font-size="15" fill="#6f665c">太低：参考不起作用</text><text x="662" y="198" font-size="15" fill="#6f665c">太高：复制/串脸</text><text x="662" y="222" font-size="15" fill="#6f665c">每次只改一个强度值</text>
+<line x1="320" y1="225" x2="335" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="620" y1="225" x2="635" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

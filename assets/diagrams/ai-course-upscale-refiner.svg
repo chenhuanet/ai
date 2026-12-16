@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2a2622"/></marker></defs>
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">放大、细化与后期：何时该停手</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">先低分定稿，再放大；细化只补细节，改不动构图，过度细化会塑料感。</text>
+<rect x="40" y="110" width="270" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">放大 Upscale</text><text x="62" y="174" font-size="15" fill="#6f665c">潜在空间/像素放大</text><text x="62" y="198" font-size="15" fill="#6f665c">倍率 1.5–2 倍逐步</text><text x="62" y="222" font-size="15" fill="#6f665c">每步检查伪影</text>
+<rect x="345" y="110" width="270" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="345" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="367" y="146" font-size="19" font-weight="700" fill="#2a2622">细化 Refiner</text><text x="367" y="174" font-size="15" fill="#6f665c">低重绘幅度 0.2–0.4</text><text x="367" y="198" font-size="15" fill="#6f665c">只修细节与质感</text><text x="367" y="222" font-size="15" fill="#6f665c">改构图请回上一层</text>
+<rect x="650" y="110" width="270" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="650" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="672" y="146" font-size="19" font-weight="700" fill="#2a2622">后期收尾</text><text x="672" y="174" font-size="15" fill="#6f665c">校正色彩与对比</text><text x="672" y="198" font-size="15" fill="#6f665c">加文字/排版</text><text x="672" y="222" font-size="15" fill="#6f665c">归档提示词与参数</text>
+<line x1="310" y1="225" x2="340" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="615" y1="225" x2="645" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">LoRA 叠加：把角色、画风与细节分层加载</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">多 LoRA 叠加会占权重预算；从单个开始，逐次加一，并记下强度。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">基础叠加</text><text x="62" y="174" font-size="15" fill="#6f665c">角色 LoRA 0.8</text><text x="62" y="198" font-size="15" fill="#6f665c">画风 LoRA 0.5</text><text x="62" y="222" font-size="15" fill="#6f665c">观察冲突</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">权重预算</text><text x="362" y="174" font-size="15" fill="#6f665c">总权重别长期过高</text><text x="362" y="198" font-size="15" fill="#6f665c">冲突时降次要者</text><text x="362" y="222" font-size="15" fill="#6f665c">必要时分开生成</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">排查</text><text x="662" y="174" font-size="15" fill="#6f665c">一次只加一个</text><text x="662" y="198" font-size="15" fill="#6f665c">同种子对照</text><text x="662" y="222" font-size="15" fill="#6f665c">记下组合配方</text>
+</svg>

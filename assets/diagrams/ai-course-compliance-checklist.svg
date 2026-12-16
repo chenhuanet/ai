@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">合规与商业发布清单</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">模型许可、素材授权、内容风险、披露标注、用途限制，五栏逐项确认。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">许可与条款</text><text x="62" y="174" font-size="15" fill="#6f665c">模型许可核对</text><text x="62" y="198" font-size="15" fill="#6f665c">平台条款保存</text><text x="62" y="222" font-size="15" fill="#6f665c">署名要求落实</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">素材与内容</text><text x="362" y="174" font-size="15" fill="#6f665c">参考图授权</text><text x="362" y="198" font-size="15" fill="#6f665c">无未许可肖像</text><text x="362" y="222" font-size="15" fill="#6f665c">商标与角色检查</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">发布</text><text x="662" y="174" font-size="15" fill="#6f665c">AI 披露标注</text><text x="662" y="198" font-size="15" fill="#6f665c">不得误导为真实</text><text x="662" y="222" font-size="15" fill="#6f665c">保留生成记录</text>
+</svg>

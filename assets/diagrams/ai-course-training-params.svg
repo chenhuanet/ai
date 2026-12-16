@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">训练参数：步数、学习率与网络秩</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">参数没有万能值；先用小规模对照，看样本图决定何时停。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">步数</text><text x="62" y="174" font-size="15" fill="#6f665c">太少学不会</text><text x="62" y="198" font-size="15" fill="#6f665c">太多过拟合</text><text x="62" y="222" font-size="15" fill="#6f665c">看中间样本图</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">学习率</text><text x="362" y="174" font-size="15" fill="#6f665c">太大震荡崩坏</text><text x="362" y="198" font-size="15" fill="#6f665c">太小几乎不变</text><text x="362" y="222" font-size="15" fill="#6f665c">从小值起试</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">网络秩与保存</text><text x="662" y="174" font-size="15" fill="#6f665c">秩越大容量越强</text><text x="662" y="198" font-size="15" fill="#6f665c">每隔若干步保存</text><text x="662" y="222" font-size="15" fill="#6f665c">保留最优检查点</text>
+</svg>

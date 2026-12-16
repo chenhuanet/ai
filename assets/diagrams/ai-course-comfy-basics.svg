@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">ComfyUI 基础：节点、连线与工作流</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">一个节点做一件事，连线传递图像、模型与参数；把工作流保存成文件即可复用。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">读图三件事</text><text x="62" y="174" font-size="15" fill="#6f665c">加载模型与提示词</text><text x="62" y="198" font-size="15" fill="#6f665c">采样器接在哪</text><text x="62" y="222" font-size="15" fill="#6f665c">图像保存输出</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">改一个变量</text><text x="362" y="174" font-size="15" fill="#6f665c">先跑通默认工作流</text><text x="362" y="198" font-size="15" fill="#6f665c">一次改一个节点</text><text x="362" y="222" font-size="15" fill="#6f665c">固定种子对比</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">复用与排查</text><text x="662" y="174" font-size="15" fill="#6f665c">保存工作流 JSON</text><text x="662" y="198" font-size="15" fill="#6f665c">红框=缺模型或节点</text><text x="662" y="222" font-size="15" fill="#6f665c">缺插件先看报错</text>
+</svg>

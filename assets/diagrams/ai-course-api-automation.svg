@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">API 与自动化：让流程自己跑起来</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">把重复步骤变成脚本任务，人负责目标、审图与例外处理。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">什么时候用 API</text><text x="62" y="174" font-size="15" fill="#6f665c">批量生成与改图</text><text x="62" y="198" font-size="15" fill="#6f665c">接入自有网站或工具</text><text x="62" y="222" font-size="15" fill="#6f665c">多模型对比</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">最小可靠结构</text><text x="362" y="174" font-size="15" fill="#6f665c">任务队列与重试</text><text x="362" y="198" font-size="15" fill="#6f665c">参数与种子留档</text><text x="362" y="222" font-size="15" fill="#6f665c">失败不静默</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">人的位置</text><text x="662" y="174" font-size="15" fill="#6f665c">设定规格与验收</text><text x="662" y="198" font-size="15" fill="#6f665c">抽检内容与合规</text><text x="662" y="222" font-size="15" fill="#6f665c">异常人工接管</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">数据集准备：数量、多样性与干净程度</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">10–30 张高质量、多角度、多光照的图通常胜过上百张杂图。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">选图原则</text><text x="62" y="174" font-size="15" fill="#6f665c">主体清晰、无多余文字</text><text x="62" y="198" font-size="15" fill="#6f665c">不同角度与表情</text><text x="62" y="222" font-size="15" fill="#6f665c">分辨率够、无严重压缩</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">去重与清洗</text><text x="362" y="174" font-size="15" fill="#6f665c">去掉模糊与重复</text><text x="362" y="198" font-size="15" fill="#6f665c">去掉水印与无关元素</text><text x="362" y="222" font-size="15" fill="#6f665c">统一风格预期</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">分目录与命名</text><text x="662" y="174" font-size="15" fill="#6f665c">训练图与验证图分开</text><text x="662" y="198" font-size="15" fill="#6f665c">名字简单可追溯</text><text x="662" y="222" font-size="15" fill="#6f665c">记录来源与授权</text>
+</svg>

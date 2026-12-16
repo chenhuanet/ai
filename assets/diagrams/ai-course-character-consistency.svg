@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2a2622"/></marker></defs>
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">角色一致性：让人物在多张图里是同一个人</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">参考图 + 种子 + 局部重绘 + LoRA 组合使用；先做一张设定图，再做系列。</text>
+<rect x="40" y="110" width="270" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">① 设定锚点</text><text x="62" y="174" font-size="15" fill="#6f665c">正面/侧面/全身</text><text x="62" y="198" font-size="15" fill="#6f665c">固定服装与配色</text><text x="62" y="222" font-size="15" fill="#6f665c">写下不可变特征</text>
+<rect x="345" y="110" width="270" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="345" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="367" y="146" font-size="19" font-weight="700" fill="#2a2622">② 固定手段</text><text x="367" y="174" font-size="15" fill="#6f665c">参考图/IP-Adapter</text><text x="367" y="198" font-size="15" fill="#6f665c">固定种子与提示词</text><text x="367" y="222" font-size="15" fill="#6f665c">必要时训练角色 LoRA</text>
+<rect x="650" y="110" width="270" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="650" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="672" y="146" font-size="19" font-weight="700" fill="#2a2622">③ 一致性检查</text><text x="672" y="174" font-size="15" fill="#6f665c">脸型、发型、服装</text><text x="672" y="198" font-size="15" fill="#6f665c">手部与比例</text><text x="672" y="222" font-size="15" fill="#6f665c">漂移就回退上一版</text>
+<line x1="310" y1="225" x2="340" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="615" y1="225" x2="645" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

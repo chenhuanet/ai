@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">找模型、看模型卡与安全边界</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">先查来源与许可，再读模型卡里的推荐参数、训练数据说明与已知限制。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">可信来源</text><text x="62" y="174" font-size="15" fill="#6f665c">官方发布页与模型库</text><text x="62" y="198" font-size="15" fill="#6f665c">社区站注意授权与描述</text><text x="62" y="222" font-size="15" fill="#6f665c">不运行来历不明的文件</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">模型卡五看</text><text x="362" y="174" font-size="15" fill="#6f665c">推荐尺寸与步数</text><text x="362" y="198" font-size="15" fill="#6f665c">推荐 CFG / 采样器</text><text x="362" y="222" font-size="15" fill="#6f665c">许可与商用条件</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">合并与融合</text><text x="662" y="174" font-size="15" fill="#6f665c">同架构权重按比例混合</text><text x="662" y="198" font-size="15" fill="#6f665c">先小比例试验</text><text x="662" y="222" font-size="15" fill="#6f665c">记下各份权重与比例</text>
+</svg>

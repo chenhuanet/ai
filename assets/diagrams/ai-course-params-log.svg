@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2a2622"/></marker></defs>
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">参数日志表：五轮逼近一张目标图</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">每一轮只改一个参数并记录；填满日志表，才叫「可控」。</text>
+<rect x="40" y="110" width="200" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">第 1 轮</text><text x="62" y="174" font-size="15" fill="#6f665c">固定目标构图</text><text x="62" y="198" font-size="15" fill="#6f665c">设种子</text><text x="62" y="222" font-size="15" fill="#6f665c">记录初稿</text>
+<rect x="255" y="110" width="200" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="255" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="277" y="146" font-size="19" font-weight="700" fill="#2a2622">第 2–3 轮</text><text x="277" y="174" font-size="15" fill="#6f665c">调 CFG / 步数</text><text x="277" y="198" font-size="15" fill="#6f665c">一次一个值</text><text x="277" y="222" font-size="15" fill="#6f665c">看阴影与结构</text>
+<rect x="470" y="110" width="200" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="470" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="492" y="146" font-size="19" font-weight="700" fill="#2a2622">第 4 轮</text><text x="492" y="174" font-size="15" fill="#6f665c">接 ControlNet</text><text x="492" y="198" font-size="15" fill="#6f665c">调权重与起止步</text><text x="492" y="222" font-size="15" fill="#6f665c">结构对齐</text>
+<rect x="685" y="110" width="235" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="685" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="707" y="146" font-size="19" font-weight="700" fill="#2a2622">第 5 轮</text><text x="707" y="174" font-size="15" fill="#6f665c">局部重绘修手/脸</text><text x="707" y="198" font-size="15" fill="#6f665c">放大收尾</text><text x="707" y="222" font-size="15" fill="#6f665c">写复盘结论</text>
+<line x1="242" y1="225" x2="253" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="457" y1="225" x2="468" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="672" y1="225" x2="683" y2="225" stroke="#2a2622" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

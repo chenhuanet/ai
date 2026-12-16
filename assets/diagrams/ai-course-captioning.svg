@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="960" height="420" fill="#f6f2ea"/>
+<text x="40" y="52" font-size="28" font-weight="700" fill="#2a2622">打标：用文字告诉模型你希望它学什么</text>
+<text x="40" y="82" font-size="16" fill="#6f665c">标出你想固定的特征，不标你想泛化的变化；触发词要短且唯一。</text>
+<rect x="40" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="40" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="62" y="146" font-size="19" font-weight="700" fill="#2a2622">打标内容</text><text x="62" y="174" font-size="15" fill="#6f665c">主体特征与服装</text><text x="62" y="198" font-size="15" fill="#6f665c">动作与场景</text><text x="62" y="222" font-size="15" fill="#6f665c">画风与材质词</text>
+<rect x="340" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="340" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="362" y="146" font-size="19" font-weight="700" fill="#2a2622">打标方式</text><text x="362" y="174" font-size="15" fill="#6f665c">手写更可控</text><text x="362" y="198" font-size="15" fill="#6f665c">自动打标再人工修</text><text x="362" y="222" font-size="15" fill="#6f665c">检查触发词逻辑</text>
+<rect x="640" y="110" width="280" height="230" rx="12" fill="#fffdf8" stroke="#2a2622" stroke-width="1.5"/><rect x="640" y="124" width="6" height="202" rx="3" fill="#b5532a"/><text x="662" y="146" font-size="19" font-weight="700" fill="#2a2622">常见错误</text><text x="662" y="174" font-size="15" fill="#6f665c">把背景全部写死</text><text x="662" y="198" font-size="15" fill="#6f665c">标签彼此矛盾</text><text x="662" y="222" font-size="15" fill="#6f665c">忘记加入触发词</text>
+</svg>
